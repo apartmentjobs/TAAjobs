@@ -1055,6 +1055,7 @@ ADAPTERS = {
 TRIANGLE = {"Wake", "Durham", "Orange", "Chatham", "Johnston", "Franklin", "Granville", "Harnett", "Lee", "Person"}
 TRIANGLE_CITIES = {"Mebane", "Rocky Mount", "Wilson"}  # people commute, and TAA has members there
 OUT = ROOT / "data" / "jobs.json"
+# fields saved for each job
 KEEP = ("title", "url", "posted_at", "pay_range", "employer", "side", "city", "county", "property", "first_seen")
 LIMIT_SECONDS = 600
 SKIP = re.compile(r"general (interest|application)|talent (community|network|pool)|future opportunit", re.I)  # not real openings
