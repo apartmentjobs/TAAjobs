@@ -59,6 +59,48 @@
    "state": "VA"
   }
  ],
+ "5 row apartments": [
+  {
+   "city": "Columbus",
+   "name": "Ridge Row Road",
+   "state": "OH"
+  },
+  {
+   "city": "Williamsburg",
+   "name": "College Row",
+   "state": "VA"
+  },
+  {
+   "city": "Redwood City",
+   "name": "Wharf Row",
+   "state": "CA"
+  },
+  {
+   "city": "Meridian Charter Township",
+   "name": "Birch Row Drive",
+   "state": "MI"
+  },
+  {
+   "city": "Florissant",
+   "name": "Nottinghill Row",
+   "state": "MO"
+  },
+  {
+   "city": "Herriman",
+   "name": "Herriman Auto Row",
+   "state": "UT"
+  },
+  {
+   "city": "Herriman",
+   "name": "Wanderer Row",
+   "state": "UT"
+  },
+  {
+   "city": "Meridian Charter Township",
+   "name": "Birch Row Drive",
+   "state": "MI"
+  }
+ ],
  "500 harry s truman drive": [
   {
    "city": "Largo",
@@ -123,6 +165,48 @@
    "city": "Union Park",
    "name": "",
    "state": "FL"
+  }
+ ],
+ "810 agnes": [
+  {
+   "city": "Premont",
+   "name": "",
+   "state": "TX"
+  },
+  {
+   "city": "Callender",
+   "name": "",
+   "state": "IA"
+  },
+  {
+   "city": "Callender",
+   "name": "",
+   "state": "IA"
+  },
+  {
+   "city": "Catonsville",
+   "name": "",
+   "state": "MD"
+  },
+  {
+   "city": "Catonsville",
+   "name": "",
+   "state": "MD"
+  },
+  {
+   "city": "Washington",
+   "name": "",
+   "state": "IL"
+  },
+  {
+   "city": "New Iberia",
+   "name": "",
+   "state": "LA"
+  },
+  {
+   "city": "Dayton",
+   "name": "",
+   "state": "OH"
   }
  ],
  "8413 valencia village ln": [
@@ -242,6 +326,13 @@
    "state": "NE"
   }
  ],
+ "albuquerque": [
+  {
+   "city": "Albuquerque",
+   "name": "Albuquerque",
+   "state": "NM"
+  }
+ ],
  "allgood roswell": [],
  "alma": [
   {
@@ -354,6 +445,13 @@
    "state": "MI"
   }
  ],
+ "antero apartments": [
+  {
+   "city": "Colorado Springs",
+   "name": "Antero Apartments",
+   "state": "CO"
+  }
+ ],
  "arecibo": [
   {
    "city": "",
@@ -443,6 +541,90 @@
    "city": "Asher",
    "name": "Asher",
    "state": "AR"
+  }
+ ],
+ "ashford place": [
+  {
+   "city": "Kansas City",
+   "name": "Ashford Place",
+   "state": "MO"
+  },
+  {
+   "city": "O\u2019Fallon",
+   "name": "Ashford Place",
+   "state": "MO"
+  },
+  {
+   "city": "Elyria",
+   "name": "Ashford Place",
+   "state": "OH"
+  },
+  {
+   "city": "Chamblee",
+   "name": "Ashford Place",
+   "state": "GA"
+  },
+  {
+   "city": "",
+   "name": "Ashford Place",
+   "state": "TX"
+  },
+  {
+   "city": "West Monroe",
+   "name": "Ashford Place",
+   "state": "LA"
+  },
+  {
+   "city": "Westfield",
+   "name": "Ashford Place",
+   "state": "IN"
+  },
+  {
+   "city": "San Diego",
+   "name": "Ashford Place",
+   "state": "CA"
+  }
+ ],
+ "atlanta": [
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "TX"
+  },
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "KS"
+  },
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "MO"
+  },
+  {
+   "city": "Briley Township",
+   "name": "Atlanta",
+   "state": "MI"
+  },
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "IL"
+  },
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "IN"
+  },
+  {
+   "city": "Atlanta",
+   "name": "Atlanta",
+   "state": "NE"
   }
  ],
  "atlanta executive office": [],
@@ -575,6 +757,48 @@
   }
  ],
  "ayra higienopolis": [],
+ "barcelona": [
+  {
+   "city": "Barcelona",
+   "name": "Barcelona",
+   "state": "NY"
+  },
+  {
+   "city": "Barcelona",
+   "name": "Barcelona",
+   "state": "AR"
+  },
+  {
+   "city": "Barcelona",
+   "name": "Barcelona",
+   "state": "LA"
+  },
+  {
+   "city": "Mayag\u00fcez",
+   "name": "Barcelona",
+   "state": ""
+  },
+  {
+   "city": "Houston",
+   "name": "Barcelona",
+   "state": "TX"
+  },
+  {
+   "city": "San Diego",
+   "name": "Barcelona",
+   "state": "CA"
+  },
+  {
+   "city": "Las Vegas",
+   "name": "Barcelona",
+   "state": "NV"
+  },
+  {
+   "city": "Phoenix",
+   "name": "Barcelona",
+   "state": "AZ"
+  }
+ ],
  "barceloneta": [
   {
    "city": "",
@@ -679,6 +903,7 @@
   }
  ],
  "beutler west sacramento": [],
+ "beyoo marina": [],
  "birmingham": [
   {
    "city": "Birmingham",
@@ -979,6 +1204,48 @@
    "state": "SC"
   }
  ],
+ "brookfield": [
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "IL"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "WI"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "CT"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "CT"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "MA"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "MO"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "NH"
+  },
+  {
+   "city": "Brookfield",
+   "name": "Brookfield",
+   "state": "VT"
+  }
+ ],
  "brothers hickory": [
   {
    "city": "Hickory",
@@ -1061,6 +1328,7 @@
    "state": "TX"
   }
  ],
+ "camelot apartments temporary role": [],
  "canada": [
   {
    "city": "Canada",
@@ -1194,6 +1462,48 @@
    "state": "SC"
   }
  ],
+ "caroline heights apartments": [
+  {
+   "city": "Berea",
+   "name": "Berea Heights Apartments",
+   "state": "SC"
+  },
+  {
+   "city": "Charlotte",
+   "name": "Parker Heights Apartments",
+   "state": "NC"
+  },
+  {
+   "city": "Kannapolis",
+   "name": "McLain Heights Apartments",
+   "state": "NC"
+  },
+  {
+   "city": "Yemassee",
+   "name": "Yemassee Heights Apartments",
+   "state": "SC"
+  },
+  {
+   "city": "Fayetteville",
+   "name": "Topeka Heights Apartments",
+   "state": "NC"
+  },
+  {
+   "city": "",
+   "name": "Tuscan Heights Apartments",
+   "state": "SC"
+  },
+  {
+   "city": "Greenville",
+   "name": "Augusta Heights Apartments",
+   "state": "SC"
+  },
+  {
+   "city": "Asheboro",
+   "name": "Madison Heights Apartments",
+   "state": "NC"
+  }
+ ],
  "carrick bend": [
   {
    "city": "",
@@ -1206,6 +1516,38 @@
    "city": "Fort Worth",
    "name": "Cassiobury Court",
    "state": "TX"
+  }
+ ],
+ "centennial": [
+  {
+   "city": "",
+   "name": "Centennial",
+   "state": "CO"
+  },
+  {
+   "city": "Centennial",
+   "name": "Centennial",
+   "state": "WY"
+  },
+  {
+   "city": "Portland",
+   "name": "Centennial",
+   "state": "OR"
+  },
+  {
+   "city": "Calumet Township",
+   "name": "Centennial",
+   "state": "MI"
+  },
+  {
+   "city": "Centennial",
+   "name": "Centennial",
+   "state": "IN"
+  },
+  {
+   "city": "Centennial",
+   "name": "Centennial",
+   "state": "WV"
   }
  ],
  "central square at watermark": [
@@ -1266,6 +1608,13 @@
    "city": "Charleston",
    "name": "Charleston",
    "state": ""
+  }
+ ],
+ "charlottesville": [
+  {
+   "city": "Charlottesville",
+   "name": "Charlottesville",
+   "state": "VA"
   }
  ],
  "chatham village": [
@@ -1398,6 +1747,18 @@
    "city": "",
    "name": "Colorado River",
    "state": ""
+  }
+ ],
+ "colorado springs": [
+  {
+   "city": "Colorado Springs",
+   "name": "Colorado Springs",
+   "state": "CO"
+  },
+  {
+   "city": "Colorado Springs",
+   "name": "Colorado Springs",
+   "state": "CO"
   }
  ],
  "columbus worthington air circleville": [],
@@ -1544,6 +1905,13 @@
   }
  ],
  "conway services hickory hill": [],
+ "conyers": [
+  {
+   "city": "Conyers",
+   "name": "Conyers",
+   "state": "GA"
+  }
+ ],
  "coppermaker square": [],
  "cork": [
   {
@@ -1595,6 +1963,50 @@
    "state": "CA"
   }
  ],
+ "cottonwood apartments": [
+  {
+   "city": "Albuquerque",
+   "name": "Cottonwood Apartments",
+   "state": "NM"
+  },
+  {
+   "city": "Mesa",
+   "name": "Cottonwood Apartments",
+   "state": "AZ"
+  },
+  {
+   "city": "Muscatine",
+   "name": "Cottonwood Apartments",
+   "state": "IA"
+  },
+  {
+   "city": "Athens",
+   "name": "Cottonwood Apartments",
+   "state": "AL"
+  },
+  {
+   "city": "Hermiston",
+   "name": "Cottonwood Apartments",
+   "state": "OR"
+  },
+  {
+   "city": "Gering",
+   "name": "Cottonwood Apartments",
+   "state": "NE"
+  },
+  {
+   "city": "Meridian",
+   "name": "Cottonwood Apartments",
+   "state": "ID"
+  },
+  {
+   "city": "Bismarck",
+   "name": "Cottonwood Apartments",
+   "state": "ND"
+  }
+ ],
+ "cottonwood ridgeview apartments": [],
+ "cottonwood westside apartments": [],
  "coventry": [
   {
    "city": "Coventry",
@@ -1812,6 +2224,7 @@
    "state": "FL"
   }
  ],
+ "domus apartments": [],
  "doral": [
   {
    "city": "",
@@ -1910,6 +2323,18 @@
    "state": "NY"
   }
  ],
+ "eagan": [
+  {
+   "city": "Eagan",
+   "name": "Eagan",
+   "state": "MN"
+  },
+  {
+   "city": "Eagan",
+   "name": "Eagan",
+   "state": "TN"
+  }
+ ],
  "eagle river": [
   {
    "city": "Eagle River",
@@ -1950,6 +2375,13 @@
    "city": "Anchorage",
    "name": "Eagle River",
    "state": ""
+  }
+ ],
+ "east pointe commons": [
+  {
+   "city": "Milwaukee",
+   "name": "East Pointe Commons",
+   "state": "WI"
   }
  ],
  "east pointe phase two": [],
@@ -2056,6 +2488,48 @@
    "city": "Greenville",
    "name": "Ellison on Broad",
    "state": "SC"
+  }
+ ],
+ "elm grove": [
+  {
+   "city": "Elm Grove",
+   "name": "Elm Grove",
+   "state": "WI"
+  },
+  {
+   "city": "Wheeling",
+   "name": "Elm Grove",
+   "state": "WV"
+  },
+  {
+   "city": "Buda",
+   "name": "Elm Grove",
+   "state": "TX"
+  },
+  {
+   "city": "Colrain",
+   "name": "Elm Grove",
+   "state": "MA"
+  },
+  {
+   "city": "Franklin Township",
+   "name": "Elm Grove",
+   "state": "PA"
+  },
+  {
+   "city": "Elm Grove",
+   "name": "Elm Grove",
+   "state": "NY"
+  },
+  {
+   "city": "Elm Grove",
+   "name": "Elm Grove",
+   "state": "NC"
+  },
+  {
+   "city": "Elm Grove",
+   "name": "Elm Grove",
+   "state": "TX"
   }
  ],
  "enclave ca": [
@@ -2284,6 +2758,49 @@
    "state": "SC"
   }
  ],
+ "fox point": [
+  {
+   "city": "Fox Point",
+   "name": "Fox Point",
+   "state": "WI"
+  },
+  {
+   "city": "Providence",
+   "name": "Fox Point",
+   "state": "RI"
+  },
+  {
+   "city": "Town of Lyndon",
+   "name": "Fox Point",
+   "state": "WI"
+  },
+  {
+   "city": "",
+   "name": "Fox Point",
+   "state": "OH"
+  },
+  {
+   "city": "",
+   "name": "Fox Point",
+   "state": "UT"
+  },
+  {
+   "city": "",
+   "name": "Fox Point",
+   "state": "OR"
+  },
+  {
+   "city": "",
+   "name": "Fox Point",
+   "state": "AK"
+  },
+  {
+   "city": "",
+   "name": "Fox Point",
+   "state": "ID"
+  }
+ ],
+ "fox point in old farm apartments": [],
  "frankfurt am main": [],
  "frankfurt corporate office": [],
  "future opportunity": [],
@@ -2299,6 +2816,13 @@
    "city": "Georgetown",
    "name": "Georgetown",
    "state": "TX"
+  }
+ ],
+ "georgia": [
+  {
+   "city": "",
+   "name": "Georgia",
+   "state": "GA"
   }
  ],
  "gibson by radius": [
@@ -2500,6 +3024,7 @@
    "state": "WV"
   }
  ],
+ "hackney house apartments": [],
  "haiku": [
   {
    "city": "Haiku",
@@ -2880,6 +3405,7 @@
  ],
  "job locations us dc": [],
  "job locations us md": [],
+ "job locations us new york": [],
  "johns island": [
   {
    "city": "Johns Island",
@@ -3017,6 +3543,48 @@
    "state": "WV"
   }
  ],
+ "kingston": [
+  {
+   "city": "City of Kingston",
+   "name": "City of Kingston",
+   "state": "NY"
+  },
+  {
+   "city": "Kingston",
+   "name": "Kingston",
+   "state": "PA"
+  },
+  {
+   "city": "South Kingstown",
+   "name": "Kingston",
+   "state": "RI"
+  },
+  {
+   "city": "South Kingstown",
+   "name": "Kingston",
+   "state": "RI"
+  },
+  {
+   "city": "Kingston",
+   "name": "Kingston",
+   "state": "NH"
+  },
+  {
+   "city": "Kingston",
+   "name": "Kingston",
+   "state": "IL"
+  },
+  {
+   "city": "Kingston",
+   "name": "Kingston",
+   "state": "MA"
+  },
+  {
+   "city": "South Brunswick",
+   "name": "Kingston",
+   "state": "NJ"
+  }
+ ],
  "kitchener waterloo": [],
  "knoxville": [
   {
@@ -3065,6 +3633,13 @@
    "city": "Ladson",
    "name": "Ladson",
    "state": "SC"
+  }
+ ],
+ "lake saint james apartments": [
+  {
+   "city": "Salt Lake City",
+   "name": "James E Kier Apartments",
+   "state": "UT"
   }
  ],
  "lake view nomi": [],
@@ -3155,6 +3730,23 @@
   }
  ],
  "lead generator": [],
+ "lemay lake apartments": [
+  {
+   "city": "Eagan",
+   "name": "Lemay Lake Apartments",
+   "state": "MN"
+  },
+  {
+   "city": "Eagan",
+   "name": "Lemay Lake Apartments",
+   "state": "MN"
+  },
+  {
+   "city": "Eagan",
+   "name": "Lemay Lake Apartments",
+   "state": "MN"
+  }
+ ],
  "liberty square": [
   {
    "city": "Baltimore",
@@ -3199,6 +3791,48 @@
  ],
  "liberty square ph i": [],
  "links at citiside": [],
+ "liverpool": [
+  {
+   "city": "Liverpool",
+   "name": "Liverpool",
+   "state": "TX"
+  },
+  {
+   "city": "Liverpool",
+   "name": "Liverpool",
+   "state": "IL"
+  },
+  {
+   "city": "Town of Salina",
+   "name": "Village of Liverpool",
+   "state": "NY"
+  },
+  {
+   "city": "Liverpool",
+   "name": "Liverpool",
+   "state": "PA"
+  },
+  {
+   "city": "Liverpool",
+   "name": "Liverpool",
+   "state": "WV"
+  },
+  {
+   "city": "Lake Station",
+   "name": "Liverpool",
+   "state": "IN"
+  },
+  {
+   "city": "Liverpool",
+   "name": "Liverpool",
+   "state": "AL"
+  },
+  {
+   "city": "Liverpool",
+   "name": "Liverpool",
+   "state": "LA"
+  }
+ ],
  "local office seattle": [],
  "london": [
   {
@@ -3470,6 +4104,29 @@
  "mccarthy west manassas": [],
  "midtown south by soleste": [],
  "midwest region remodeling industry": [],
+ "millcreek": [
+  {
+   "city": "Millcreek",
+   "name": "Millcreek",
+   "state": "UT"
+  },
+  {
+   "city": "Millcreek",
+   "name": "Millcreek",
+   "state": "MS"
+  },
+  {
+   "city": "Millcreek",
+   "name": "Millcreek",
+   "state": "MO"
+  },
+  {
+   "city": "Millcreek Township",
+   "name": "Millcreek Township",
+   "state": "PA"
+  }
+ ],
+ "millstone lakes apartments": [],
  "milton keynes": [
   {
    "city": "Town of Niskayuna",
@@ -3480,6 +4137,13 @@
    "city": "",
    "name": "Milton Keynes Court",
    "state": "FL"
+  }
+ ],
+ "minnesota": [
+  {
+   "city": "",
+   "name": "Minnesota",
+   "state": "MN"
   }
  ],
  "miramar": [
@@ -3716,6 +4380,20 @@
   }
  ],
  "new fountainbridge": [],
+ "new mexico": [
+  {
+   "city": "",
+   "name": "New Mexico",
+   "state": "NM"
+  }
+ ],
+ "new westminster": [
+  {
+   "city": "Hockessin",
+   "name": "Westminster",
+   "state": "DE"
+  }
+ ],
  "new york": [
   {
    "city": "New York",
@@ -3790,6 +4468,13 @@
   }
  ],
  "norcal roseville": [],
+ "norden range apartments": [
+  {
+   "city": "Oconomowoc",
+   "name": "Norden Range Apartments",
+   "state": "WI"
+  }
+ ],
  "north charleston": [
   {
    "city": "North Charleston",
@@ -3863,6 +4548,40 @@
    "city": "Ocean City",
    "name": "Isle of Wight Bay",
    "state": "MD"
+  }
+ ],
+ "oconomowoc": [
+  {
+   "city": "Oconomowoc",
+   "name": "Oconomowoc",
+   "state": "WI"
+  },
+  {
+   "city": "",
+   "name": "Town of Oconomowoc",
+   "state": "WI"
+  }
+ ],
+ "ohio": [
+  {
+   "city": "",
+   "name": "Ohio",
+   "state": "OH"
+  },
+  {
+   "city": "",
+   "name": "Ohio County",
+   "state": "KY"
+  },
+  {
+   "city": "",
+   "name": "Ohio County",
+   "state": "IN"
+  },
+  {
+   "city": "",
+   "name": "Ohio County",
+   "state": "WV"
   }
  ],
  "one hampton lake": [
@@ -4021,6 +4740,13 @@
    "state": "AZ"
   }
  ],
+ "pavilions apartments": [
+  {
+   "city": "Stockton",
+   "name": "The Pavilions Apartments",
+   "state": "CA"
+  }
+ ],
  "pawtucket": [
   {
    "city": "Pawtucket",
@@ -4111,6 +4837,43 @@
   }
  ],
  "phone sales rehash specialist": [],
+ "plano": [
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "TX"
+  },
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "IA"
+  },
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "IL"
+  },
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "OH"
+  },
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "IN"
+  },
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "MO"
+  },
+  {
+   "city": "Plano",
+   "name": "Plano",
+   "state": "KY"
+  }
+ ],
  "plumbing and drains": [
   {
    "city": "San Diego",
@@ -4293,6 +5056,7 @@
   }
  ],
  "regent saint and gibbons st": [],
+ "religh": [],
  "remodeling industry": [
   {
    "city": "Tukwila",
@@ -4531,6 +5295,48 @@
    "state": "TX"
   }
  ],
+ "richmond hill": [
+  {
+   "city": "Richmond Hill",
+   "name": "Richmond Hill",
+   "state": "GA"
+  },
+  {
+   "city": "New York",
+   "name": "Richmond Hill",
+   "state": "NY"
+  },
+  {
+   "city": "Knoxville",
+   "name": "Richmond Hill",
+   "state": "TN"
+  },
+  {
+   "city": "Asheville",
+   "name": "Richmond Hill",
+   "state": "NC"
+  },
+  {
+   "city": "",
+   "name": "Richmond Hill",
+   "state": "NY"
+  },
+  {
+   "city": "Bridgewater",
+   "name": "Richmond Hill",
+   "state": "VT"
+  },
+  {
+   "city": "Dighton",
+   "name": "Richmond Hill",
+   "state": "MA"
+  },
+  {
+   "city": "",
+   "name": "Richmond Hill",
+   "state": "VA"
+  }
+ ],
  "rightime chino": [],
  "rightime lancaster": [],
  "rightime riverside": [],
@@ -4717,6 +5523,13 @@
    "city": "Salford Township",
    "name": "Salford Township",
    "state": "PA"
+  }
+ ],
+ "salt lake city": [
+  {
+   "city": "Salt Lake City",
+   "name": "Salt Lake City",
+   "state": "UT"
   }
  ],
  "san antonio office": [
@@ -4932,6 +5745,48 @@
    "state": "MI"
   }
  ],
+ "south": [
+  {
+   "city": "St. Augustine South",
+   "name": "St. Augustine South",
+   "state": "FL"
+  },
+  {
+   "city": "",
+   "name": "South",
+   "state": "CA"
+  },
+  {
+   "city": "South",
+   "name": "South",
+   "state": "KY"
+  },
+  {
+   "city": "",
+   "name": "South",
+   "state": "SC"
+  },
+  {
+   "city": "",
+   "name": "South",
+   "state": "SC"
+  },
+  {
+   "city": "Salt Lake City",
+   "name": "South",
+   "state": "UT"
+  },
+  {
+   "city": "Livingston",
+   "name": "South",
+   "state": "TX"
+  },
+  {
+   "city": "",
+   "name": "South",
+   "state": "MS"
+  }
+ ],
  "south blvd": [
   {
    "city": "Evanston",
@@ -5039,6 +5894,28 @@
    "state": "MO"
   }
  ],
+ "southern california": [
+  {
+   "city": "South Gate",
+   "name": "Southern @ California",
+   "state": "CA"
+  },
+  {
+   "city": "Los Angeles",
+   "name": "University of Southern California",
+   "state": "CA"
+  },
+  {
+   "city": "Los Angeles",
+   "name": "Southern California Institute of Architecture",
+   "state": "CA"
+  },
+  {
+   "city": "Costa Mesa",
+   "name": "Vanguard University",
+   "state": "CA"
+  }
+ ],
  "sova": [
   {
    "city": "Denver",
@@ -5104,6 +5981,7 @@
    "state": "FL"
   }
  ],
+ "stonebriar of frisco apartments": [],
  "stoneleigh on spring crk": [],
  "stoney trace": [
   {
@@ -5115,6 +5993,13 @@
    "city": "",
    "name": "Stoney Trace",
    "state": "FL"
+  }
+ ],
+ "sugarmont apartments": [
+  {
+   "city": "Salt Lake City",
+   "name": "Sugarmont Apartments",
+   "state": "UT"
   }
  ],
  "summer 2027": [
@@ -5208,6 +6093,23 @@
    "state": "TN"
   }
  ],
+ "texas": [
+  {
+   "city": "",
+   "name": "Texas",
+   "state": "TX"
+  },
+  {
+   "city": "",
+   "name": "Texas County",
+   "state": "MO"
+  },
+  {
+   "city": "",
+   "name": "Texas County",
+   "state": "OK"
+  }
+ ],
  "the almere": [],
  "the avant at pembroke pines apartments bh": [],
  "the belvedere by soleste": [],
@@ -5255,6 +6157,7 @@
  ],
  "the canopy west river 2": [],
  "the champion at bluegrass apartments bh": [],
+ "the chiswick at dunwood apartments": [],
  "the core": [
   {
    "city": "",
@@ -5297,6 +6200,7 @@
    "state": "WI"
   }
  ],
+ "the corners of brookfield apartments": [],
  "the crossing at barry road apartments bh": [],
  "the drummond": [
   {
@@ -5466,6 +6370,13 @@
    "state": "NJ"
   }
  ],
+ "the north end apartments": [
+  {
+   "city": "Detroit",
+   "name": "North End Village Apartments",
+   "state": "MI"
+  }
+ ],
  "the oasis at pavilion park apartments bh": [
   {
    "city": "Midland",
@@ -5473,6 +6384,7 @@
    "state": "TX"
   }
  ],
+ "the orchards at cherry creek park apartments": [],
  "the oria boynton beach": [],
  "the pradera": [
   {
@@ -5594,6 +6506,18 @@
  "three round tower b": [],
  "three round towers": [],
  "thurman lofts": [],
+ "timber hollow apartments": [
+  {
+   "city": "Charlotte",
+   "name": "Timber Hollow Drive",
+   "state": "NC"
+  },
+  {
+   "city": "Charlotte",
+   "name": "Timber Hollow Drive",
+   "state": "NC"
+  }
+ ],
  "tinton falls": [
   {
    "city": "Tinton Falls",
@@ -5730,6 +6654,18 @@
  "unique services naples": [],
  "unique services parrish": [],
  "up to 299 units river oaks houston tx": [],
+ "utah": [
+  {
+   "city": "",
+   "name": "Utah",
+   "state": "UT"
+  },
+  {
+   "city": "",
+   "name": "Utah County",
+   "state": "UT"
+  }
+ ],
  "valdebebas": [],
  "valle la piramide": [],
  "views at coolray field": [],
@@ -5753,6 +6689,13 @@
    "city": "Georgetown",
    "name": "Villages At Lanes Run",
    "state": "KY"
+  }
+ ],
+ "virginia": [
+  {
+   "city": "",
+   "name": "Virginia",
+   "state": "VA"
   }
  ],
  "w columbia": [
@@ -5935,6 +6878,13 @@
  "will fix it kerrville": [],
  "will fix it san antonio": [],
  "willeo creek at roswell apartments bh": [],
+ "wisconsin": [
+  {
+   "city": "",
+   "name": "Wisconsin",
+   "state": "WI"
+  }
+ ],
  "woking": [
   {
    "city": "Los Angeles",
@@ -5969,5 +6919,29 @@
  ],
  "yes provo": [],
  "yes saint george": [],
- "yes salt lake city": []
+ "yes salt lake city": [],
+ "yugo claraval": [],
+ "yugo port": [],
+ "yuma": [
+  {
+   "city": "Yuma",
+   "name": "Yuma",
+   "state": "AZ"
+  },
+  {
+   "city": "",
+   "name": "Yuma County",
+   "state": "CO"
+  },
+  {
+   "city": "",
+   "name": "Yuma County",
+   "state": "AZ"
+  },
+  {
+   "city": "Yuma",
+   "name": "Yuma",
+   "state": "CO"
+  }
+ ]
 }
