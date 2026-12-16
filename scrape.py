@@ -1058,6 +1058,7 @@ OUT = ROOT / "data" / "jobs.json"
 # fields saved for each job
 KEEP = ("title", "url", "posted_at", "pay_range", "employer", "side", "city", "county", "property", "first_seen")
 LIMIT_SECONDS = 600
+DEADLINE = 25 * 60
 SKIP = re.compile(r"general (interest|application)|talent (community|network|pool)|future opportunit", re.I)  # not real openings
 
 
@@ -1077,7 +1078,7 @@ def fetch(e):
 
 
 def main():
-    from concurrent.futures import ThreadPoolExecutor
+    from concurrent.futures import ThreadPoolExecutor, wait
     from places import norm_state
     prev = json.loads(OUT.read_text()) if OUT.exists() else {}
     prev_jobs = [j for j in prev.get("jobs", []) if j.get("title")]
@@ -1088,9 +1089,20 @@ def main():
     placer = Placer(geocode=True)
     workday_ = [e for e in live if e["system"] == "workday"]
     groups = [workday_] + [[e] for e in live if e["system"] != "workday"]  # Workday: one board at a time
-    with ThreadPoolExecutor(8) as pool:
-        done = [r for g in pool.map(lambda g: [fetch(e) for e in g], groups) for r in g]
-    by = {r[0]["employer"]: r for r in done}
+    # A site that hangs can't hold up the rest: after DEADLINE we go on with whatever has finished.
+    by = {}
+
+    def work(g):
+        for e in g:
+            by[e["employer"]] = fetch(e)
+            print(f"read {e['employer']}: {by[e['employer']][2][:80]} ({by[e['employer']][3]:.0f}s)", flush=True)
+
+    pool = ThreadPoolExecutor(10)
+    futures = [pool.submit(work, g) for g in groups]
+    wait(futures, timeout=DEADLINE)
+    by = dict(by)
+    for e in live:
+        by.setdefault(e["employer"], (e, [], "error: took too long", DEADLINE))
     jobs, report = [], []
     for e in live:
         _, raw, status, secs = by[e["employer"]]
@@ -1140,4 +1152,7 @@ def main():
 
 
 if __name__ == "__main__":
+    import os
     main()
+    sys.stdout.flush()
+    os._exit(0)  # don't wait for a hung site
