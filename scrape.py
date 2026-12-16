@@ -229,7 +229,7 @@ def workday(url, details=True, passes=("carolinas", "usa")):
             time.sleep(3)
 
     if carolinas and "carolinas" in passes:
-        yield from read(carolinas, details, 5)
+        yield from read(carolinas, details, 3)
     if carolinas:  # this board only needs the Triangle
         return
     try:
@@ -1056,7 +1056,7 @@ TRIANGLE = {"Wake", "Durham", "Orange", "Chatham", "Johnston", "Franklin", "Gran
 TRIANGLE_CITIES = {"Mebane", "Rocky Mount", "Wilson"}  # people commute, and TAA has members there
 OUT = ROOT / "data" / "jobs.json"
 # fields saved for each job
-KEEP = ("title", "url", "posted_at", "pay_range", "employer", "side", "city", "county", "property", "first_seen")
+KEEP = ("title", "url", "posted_at", "pay_range", "employer", "side", "city", "county", "property", "first_seen", "last_ok")
 LIMIT_SECONDS = 600
 DEADLINE = 25 * 60
 SKIP = re.compile(r"general (interest|application)|talent (community|network|pool)|future opportunit", re.I)  # not real openings
@@ -1088,6 +1088,9 @@ def main():
     only = set(sys.argv[1:])
     placer = Placer(geocode=True)
     workday_ = [e for e in live if e["system"] == "workday"]
+    if workday_:  # start at a different company each run, so if Workday slows us down it isn't always the same ones that wait
+        k = (datetime.now(timezone.utc).timetuple().tm_yday * 2 + (datetime.now(timezone.utc).hour > 15)) * 7 % len(workday_)
+        workday_ = workday_[k:] + workday_[:k]
     groups = [workday_] + [[e] for e in live if e["system"] != "workday"]  # Workday: one board at a time
     # A site that hangs can't hold up the rest: after DEADLINE we go on with whatever has finished.
     by = {}
@@ -1126,10 +1129,12 @@ def main():
             seen.add(k)
             j["side"] = e["side"]
             j["first_seen"] = old.get(j["url"] + "|" + j["title"], {}).get("first_seen", TODAY)
+            j["last_ok"] = TODAY
             found.append(j)
         if status != "ok":  # keep what we had last time, so one bad day doesn't empty the board
             have = {(j["url"], j["title"]) for j in found}
-            found += [j for j in prev_jobs if j["employer"] == e["employer"] and (j["url"], j["title"]) not in have]
+            found += [j for j in prev_jobs if j["employer"] == e["employer"] and (j["url"], j["title"]) not in have
+                      and (date.today() - date.fromisoformat(j.get("last_ok") or TODAY)).days <= 4]  # then drop them as too old
         jobs += found
         report.append({"employer": e["employer"], "side": e["side"], "system": e["system"], "status": status,
                        "triangle": len(found), "nc": nc, "all_jobs_seen": len(raw), "seconds": round(secs),
