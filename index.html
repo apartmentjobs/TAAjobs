@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAA Member Jobs | Triangle Apartment Association</title>
+<meta name="description" content="Open jobs in the Triangle with Triangle Apartment Association members: apartment communities and the vendors and suppliers that serve them.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213c;--blue:#01215a;--red:#ae1f2d;--gold:#faa31b;--gold-soft:#fff3dc;--red-soft:#fbe9ea;--bg:#eeeff1;--line:#d8dbe1;--muted:#566074;--ink:#1b2436}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Open Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--blue)} button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+.preview{background:var(--gold);color:var(--navy);text-align:center;font-size:14px;font-weight:600;padding:6px 14px}
+.top{background:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+.top img{display:block;height:70px;width:auto}
+.top nav{display:flex;align-items:center;gap:20px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none}.top nav a:hover{color:var(--red)}
+.lang{background:none;border:2px solid var(--navy);border-radius:6px;padding:5px 12px;font-weight:700;font-size:14px;cursor:pointer}
+.hero{background:var(--blue);color:#fff;padding:30px 0 74px}
+.hero h1{margin:0 0 6px;font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-.5px;text-wrap:balance}
+.hero p{margin:0;max-width:640px;color:#dfe5f2}
+.sides{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-50px}
+.side{background:#fff;border:0;border-top:6px solid var(--navy);border-radius:8px;padding:14px 16px;text-align:left;cursor:pointer;box-shadow:0 2px 8px rgba(20,33,60,.14)}
+.side[data-s=multifamily]{border-top-color:var(--red)}.side[data-s=vendor]{border-top-color:var(--gold)}
+.side b{display:block;font-size:17px;line-height:1.25}.side span{color:var(--muted);font-size:14px}
+.side[aria-pressed=true]{background:var(--navy);color:#fff}.side[aria-pressed=true] span{color:#d5dbe8}
+.tabs{display:flex;gap:22px;margin:22px 0 12px;border-bottom:2px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:8px 2px;font-weight:700;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--navy);border-bottom-color:var(--gold)}
+.filters{background:#fff;border-radius:8px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.grid label{font-size:13px;font-weight:700;color:var(--muted)}
+input[type=search],select{width:100%;padding:10px 12px;border:1px solid #b9c0cd;border-radius:6px;background:#fff;color:var(--ink);font-weight:400;font-size:16px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:15px}
+.checks label{display:flex;gap:7px;align-items:center;cursor:pointer}.checks input{width:18px;height:18px;accent-color:var(--blue);margin:0}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 2px 10px;flex-wrap:wrap}.bar p{margin:0}
+.ghost{background:#fff;border:1px solid var(--navy);border-radius:6px;padding:6px 14px;font-weight:600;font-size:14px;cursor:pointer}
+.job{background:#fff;border-radius:8px;border-left:6px solid var(--red);padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:center}
+.job.vendor{border-left-color:var(--gold)}
+.job h2{margin:0;font-size:18px;line-height:1.3}.job h2 a{color:var(--navy);text-decoration:none}.job h2 a:hover{text-decoration:underline}
+.job .co{font-weight:600}.job .meta{color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;font-weight:600;padding:2px 9px;border-radius:4px;background:var(--bg)}
+.tag.multifamily{background:var(--red-soft);color:#861520}.tag.vendor{background:var(--gold-soft);color:#6e4400}.tag.pay{background:#e2f2e7;color:#1c5a34}.tag.new{background:var(--navy);color:#fff}
+.apply{background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border-radius:6px;padding:10px 18px;white-space:nowrap;text-align:center}.apply:hover{background:var(--red)}
+.empty{background:#fff;border-radius:8px;padding:28px;text-align:center}
+.more{display:block;width:100%;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:13px;font-weight:700;cursor:pointer;margin:4px 0 20px}
+.cos{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px;margin:12px 0 24px}
+.coc{background:#fff;border-radius:8px;border-left:6px solid var(--red);padding:12px 14px;display:flex;flex-direction:column;gap:4px}.coc.vendor{border-left-color:var(--gold)}
+.coc b{line-height:1.3}.coc .row{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}.coc button{background:none;border:0;padding:0;color:var(--red);font-weight:700;cursor:pointer;text-decoration:underline}
+footer{background:var(--navy);color:#d5dbe8;margin-top:28px;padding:24px 0 34px;font-size:14px}footer a{color:#fff}footer p{margin:0 0 8px}
+@media(max-width:720px){.top img{height:52px}.top nav a{display:none}.hero{padding:22px 0 66px}.hero h1{font-size:27px}.sides{gap:6px}.side{padding:10px}.side b{font-size:14px}.side span{font-size:13px}.grid{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr}.apply{margin-top:10px}}
+</style>
+</head>
+<body>
+<div class="preview" data-t="preview"></div>
+<div class="top"><div class="wrap">
+  <a href="./"><img src="taa-logo.png" width="720" height="297" alt="Triangle Apartment Association"></a>
+  <nav><a href="https://www.triangleaptassn.org/" target="_blank" rel="noopener" data-t="home"></a><button class="lang" id="lang" type="button"></button></nav>
+</div></div>
+<header class="hero"><div class="wrap"><h1 data-t="h1"></h1><p data-t="sub"></p></div></header>
+<main class="wrap">
+  <div class="sides" id="sides" role="group"></div>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tJobs" aria-controls="jobs" aria-selected="true" data-t="tabJobs"></button>
+    <button type="button" role="tab" id="tCos" aria-controls="cos" aria-selected="false" data-t="tabCos"></button>
+  </div>
+  <section id="jobs" role="tabpanel" aria-labelledby="tJobs">
+    <div class="filters">
+      <label class="sr" for="q" data-t="search"></label><input type="search" id="q" autocomplete="off">
+      <div class="grid">
+        <label><span data-t="city"></span><select id="city"></select></label>
+        <label><span data-t="type"></span><select id="type"></select></label>
+        <label><span data-t="company"></span><select id="company"></select></label>
+        <label><span data-t="sort"></span><select id="sort"></select></label>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="first"><span data-t="first"></span></label>
+        <label><input type="checkbox" id="pay"><span data-t="pay"></span></label>
+        <label><input type="checkbox" id="fresh"><span data-t="fresh"></span></label>
+      </div>
+    </div>
+    <div class="bar"><p id="count" aria-live="polite"></p><button class="ghost" type="button" id="clear" data-t="clear"></button></div>
+    <div id="list"></div><button class="more" id="more" type="button" hidden></button>
+  </section>
+  <section id="cos" role="tabpanel" aria-labelledby="tCos" hidden>
+    <p data-t="cosIntro"></p>
+    <label class="sr" for="cq" data-t="cosSearch"></label><input type="search" id="cq" autocomplete="off">
+    <div class="cos" id="coList"></div>
+  </section>
+</main>
+<footer><div class="wrap"><p data-t="foot"></p><p id="updated"></p><p><a href="https://careers.triangleaptassn.org/" target="_blank" rel="noopener" data-t="career"></a></p></div></footer>
+<script>
+const T={en:{
+ preview:"Preview for the TAA Community Outreach Committee. Not yet an official TAA page.",
+ home:"triangleaptassn.org",lang:"Español",h1:"Work with a TAA member company",
+ sub:"Open jobs in Raleigh, Durham, Chapel Hill and nearby, at apartment communities and at the companies that serve them. Updated every day.",
+ all:"All jobs",multifamily:"Apartment communities",vendor:"Vendors & suppliers",n:n=>`${n} open ${n===1?"job":"jobs"}`,
+ tabJobs:"Open jobs",tabCos:"Member careers pages",search:"Search",ph:"Search job titles or companies",
+ city:"City",anyCity:"Any city",type:"Job type",anyType:"Any type",company:"Company",anyCompany:"Any company",sort:"Sort",newest:"Newest first",az:"Job title A to Z",co:"Company A to Z",
+ first:"Good first job",pay:"Shows pay",fresh:"New this week",clear:"Clear filters",
+ count:n=>`<b>${n}</b> ${n===1?"job":"jobs"}`,empty:"No jobs match these filters right now.",more:n=>`Show ${n} more`,apply:"View and apply",isNew:"New",
+ posted:d=>`Posted ${d}`,found:d=>`Added ${d}`,
+ cosIntro:"These TAA members have a careers page. Some small companies don't list openings online in a way we can collect, so check their page or call them.",
+ cosSearch:"Search companies",see:"See their jobs here",page:"Careers page",
+ foot:"Jobs come directly from each TAA member's own careers page. Always check the details there before you apply.",
+ updated:d=>`Last updated ${d}.`,career:"TAA Career Center",err:"Jobs couldn't load. Please refresh the page.",
+ types:{leasing:"Leasing",pm:"Property management",maint:"Apartment maintenance",trades:"Skilled trades & technicians",grounds:"Landscaping & grounds",clean:"Cleaning, porter & trash",drive:"Warehouse & driving",sales:"Sales & customer service",office:"Office & professional",other:"Other"}},
+es:{
+ preview:"Versión de prueba para el Comité de Alcance Comunitario de TAA. Todavía no es una página oficial de TAA.",
+ home:"triangleaptassn.org",lang:"English",h1:"Trabaja con una empresa miembro de TAA",
+ sub:"Empleos en Raleigh, Durham, Chapel Hill y alrededores, en comunidades de apartamentos y en las empresas que les dan servicio. Se actualiza todos los días.",
+ all:"Todos",multifamily:"Comunidades de apartamentos",vendor:"Proveedores",n:n=>`${n} ${n===1?"empleo":"empleos"}`,
+ tabJobs:"Empleos disponibles",tabCos:"Páginas de empleo",search:"Buscar",ph:"Buscar puestos o empresas",
+ city:"Ciudad",anyCity:"Cualquier ciudad",type:"Tipo de empleo",anyType:"Cualquier tipo",company:"Empresa",anyCompany:"Cualquier empresa",sort:"Ordenar",newest:"Más recientes",az:"Puesto A a Z",co:"Empresa A a Z",
+ first:"Buen primer empleo",pay:"Muestra el pago",fresh:"Nuevos esta semana",clear:"Borrar filtros",
+ count:n=>`<b>${n}</b> ${n===1?"empleo":"empleos"}`,empty:"No hay empleos con estos filtros en este momento.",more:n=>`Ver ${n} más`,apply:"Ver y aplicar",isNew:"Nuevo",
+ posted:d=>`Publicado el ${d}`,found:d=>`Agregado el ${d}`,
+ cosIntro:"Estos miembros de TAA tienen una página de empleo. Algunas empresas pequeñas no publican sus vacantes de una forma que podamos recopilar, así que revisa su página o llámalas.",
+ cosSearch:"Buscar empresas",see:"Ver sus empleos aquí",page:"Página de empleo",
+ foot:"Los empleos vienen directamente de la página de empleo de cada miembro de TAA. Revisa siempre los detalles allí antes de aplicar.",
+ updated:d=>`Última actualización: ${d}.`,career:"Centro de empleo de TAA (en inglés)",err:"No se pudieron cargar los empleos. Actualiza la página.",
+ types:{leasing:"Alquileres",pm:"Administración de propiedades",maint:"Mantenimiento de apartamentos",trades:"Oficios y técnicos",grounds:"Jardinería",clean:"Limpieza y basura",drive:"Almacén y conductores",sales:"Ventas y atención al cliente",office:"Oficina y profesional",other:"Otros"}}};
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lang="en",side="all",D={jobs:[],companies:[]},shown=30;
+try{lang=localStorage.getItem("taa-lang")||(navigator.language.startsWith("es")?"es":"en")}catch(e){}
+const t=k=>T[lang][k];
+function typeOf(j){const s=j.title.toLowerCase(),mf=j.side==="multifamily";
+ if(/porter|housekeep|custodi|janitor|cleaner|cleaning|valet trash|trash collector|waste collect/.test(s))return"clean";
+ if(/driver|warehouse|cdl|delivery|forklift|loader|dispatch/.test(s))return"drive";
+ if(/grounds|landscap|lawn|irrigation|arborist|tree |climber|gardener|mow/.test(s))return"grounds";
+ if(/leasing|lease-up/.test(s))return"leasing";
+ if(mf&&/mainten|technician|\btech\b|make.?ready|service (manager|supervisor|director)|hvac|painter/.test(s))return"maint";
+ if(/(community|property|apartment|business|assistant|portfolio|regional) (manager|director)|resident (services|relations)/.test(s)&&mf)return"pm";
+ if(/mainten|technician|\btech\b|hvac|plumb|electric|install|sprinkler|roof|carpent|foreman|superintendent|mechanic|welder|painter|crew|laborer|helper|apprentice|fitter|inspector/.test(s))return"trades";
+ if(/sales|account (manager|executive)|customer|business develop|store|cashier|retail|seller|merchand|teller|banker/.test(s))return"sales";
+ if(/account|admin|office|analyst|coordinator|manager|director|human resources|recruit|engineer|payroll|assistant|specialist|developer|compliance/.test(s))return"office";
+ return"other"}
+const FIRST=/porter|grounds|housekeep|custodi|janitor|cleaner|make.?ready|apprentice|trainee|helper|laborer|crew member|trash collector|leasing (consultant|agent|associate|professional|specialist)|warehouse associate|entry.level|cashier|concierge|receptionist|(maintenance|service) (assistant|tech(nician)? i)\b/i,NOTF=/manager|supervisor|director|lead|senior|\bsr\b|\bii+\b|foreman/i;
+const today=new Date().toLocaleDateString("en-CA"),ago=d=>Math.round((new Date(today)-new Date(d))/864e5);
+const when=j=>j.posted_at||(j.first_seen>D.tracking_since?j.first_seen:"");
+const fmt=d=>new Date(d+"T12:00").toLocaleDateString(lang,{month:"short",day:"numeric"});
+function opts(id,first,items){const v=$(id).value;$(id).innerHTML=(first?`<option value="">${esc(first)}</option>`:"")+items.map(([a,b])=>`<option value="${esc(a)}">${esc(b)}</option>`).join("");if([...$(id).options].some(o=>o.value===v))$(id).value=v}
+const inSide=j=>side==="all"||j.side===side;
+function tally(k,not){const c={};D.jobs.filter(j=>inSide(j)&&pass(j,not)).forEach(j=>(k==="city"?j.cities:[j[k]]).forEach(v=>c[v]=(c[v]||0)+1));return c}
+function pass(j,not){const q=$("q").value.toLowerCase().split(/\s+/).filter(Boolean),h=`${j.title} ${j.employer} ${j.property||""} ${j.cities.join(" ")}`.toLowerCase();
+ return q.every(w=>h.includes(w))&&(not==="city"||!$("city").value||j.cities.includes($("city").value))&&(not==="_t"||!$("type").value||j._t===$("type").value)&&(not==="employer"||!$("company").value||j.employer===$("company").value)
+ &&(!$("first").checked||FIRST.test(j.title)&&!NOTF.test(j.title))&&(!$("pay").checked||j.pay_range)&&(!$("fresh").checked||when(j)&&ago(when(j))<=7)}
+function draw(){
+ $("sides").innerHTML=["all","multifamily","vendor"].map(s=>`<button type="button" class="side" data-s="${s}" aria-pressed="${s===side}"><b>${esc(t(s))}</b><span>${t("n")(D.jobs.filter(j=>s==="all"||j.side===s).length)}</span></button>`).join("");
+ let c=tally("city","city");opts("city",t("anyCity"),Object.keys(c).sort().map(x=>[x,`${x} (${c[x]})`]));
+ c=tally("_t","_t");opts("type",t("anyType"),Object.keys(t("types")).filter(x=>c[x]).map(x=>[x,`${t("types")[x]} (${c[x]})`]));
+ c=tally("employer","employer");opts("company",t("anyCompany"),Object.keys(c).sort((a,b)=>a.localeCompare(b)).map(x=>[x,`${x} (${c[x]})`]));
+ opts("sort","",[["new",t("newest")],["az",t("az")],["co",t("co")]]);
+ const by=$("sort").value,L=D.jobs.filter(j=>inSide(j)&&pass(j)).sort((a,b)=>by==="az"?a.title.localeCompare(b.title):by==="co"?a.employer.localeCompare(b.employer)||a.title.localeCompare(b.title):when(b).localeCompare(when(a))||a.title.localeCompare(b.title));
+ $("count").innerHTML=t("count")(L.length);
+ $("list").innerHTML=L.slice(0,shown).map(j=>{const w=when(j);return`<article class="job ${j.side}"><div><h2><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2><div class="co">${esc(j.employer)}</div><div class="meta">${esc([j.property,j.cities.length&&j.cities.join(", ")+", NC",w&&t(j.posted_at?"posted":"found")(fmt(w))].filter(Boolean).join(" · "))}</div><div class="tags"><span class="tag ${j.side}">${esc(t(j.side))}</span><span class="tag">${esc(t("types")[j._t])}</span>${j.pay_range?`<span class="tag pay">${esc(j.pay_range)}</span>`:""}${w&&ago(w)<=7?`<span class="tag new">${t("isNew")}</span>`:""}</div></div><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener" aria-label="${esc(t("apply")+": "+j.title)}">${t("apply")}</a></article>`}).join("")||`<div class="empty">${t("empty")}</div>`;
+ const left=L.length-shown;$("more").hidden=left<=0;$("more").textContent=t("more")(Math.min(30,left));
+ const n={};D.jobs.forEach(j=>n[j.employer]=(n[j.employer]||0)+1);const cq=$("cq").value.toLowerCase();
+ $("coList").innerHTML=D.companies.filter(x=>(side==="all"||x.side===side)&&x.name.toLowerCase().includes(cq)).sort((a,b)=>a.name.localeCompare(b.name)).map(x=>`<div class="coc ${x.side}"><b>${esc(x.name)}</b><div class="row">${n[x.name]?`<button type="button" data-co="${esc(x.name)}">${t("see")} (${n[x.name]})</button>`:""}<a href="${esc(x.page)}" target="_blank" rel="noopener">${t("page")}</a></div></div>`).join("")||`<div class="empty">${t("empty")}</div>`}
+function words(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("lang").textContent=t("lang");$("q").placeholder=t("ph");$("cq").placeholder=t("cosSearch");if(D.generated_at)$("updated").textContent=t("updated")(new Date(D.generated_at).toLocaleString(lang,{dateStyle:"medium",timeStyle:"short"}));draw()}
+function tab(c){$("jobs").hidden=c;$("cos").hidden=!c;$("tJobs").setAttribute("aria-selected",!c);$("tCos").setAttribute("aria-selected",c)}
+const reset=()=>{["q","city","type","company"].forEach(i=>$(i).value="");["first","pay","fresh"].forEach(i=>$(i).checked=false)};
+$("sides").onclick=e=>{const b=e.target.closest(".side");if(b){side=b.dataset.s;shown=30;draw();$("sides").querySelector(`[data-s=${side}]`).focus()}};
+["city","type","company","sort","first","pay","fresh"].forEach(i=>$(i).onchange=()=>{shown=30;draw()});["q","cq"].forEach(i=>$(i).oninput=()=>{shown=30;draw()});
+$("clear").onclick=()=>{reset();draw()};$("more").onclick=()=>{shown+=30;draw()};$("tJobs").onclick=()=>tab(false);$("tCos").onclick=()=>tab(true);
+$("coList").onclick=e=>{const b=e.target.closest("[data-co]");if(b){reset();draw();$("company").value=b.dataset.co;tab(false);draw();scrollTo(0,0)}};
+$("lang").onclick=()=>{lang=lang==="en"?"es":"en";try{localStorage.setItem("taa-lang",lang)}catch(e){}words()};
+words();
+fetch("data/jobs.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;const g=new Map();d.jobs.filter(j=>j.title).forEach(j=>{const k=j.url+"|"+j.title,o=g.get(k);if(o){if(j.city&&!o.cities.includes(j.city))o.cities.push(j.city)}else{j.cities=j.city?[j.city]:[];j._t=typeOf(j);g.set(k,j)}});D.jobs=[...g.values()];D.jobs.forEach(j=>j.cities.sort());words()}).catch(e=>{console.error(e);$("list").innerHTML=`<div class="empty">${t("err")}</div>`});
+</script>
+</body>
+</html>

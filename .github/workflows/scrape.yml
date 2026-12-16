@@ -1,0 +1,34 @@
+name: Update jobs
+on:
+  schedule:
+    - cron: "47 10 * * *"   # about 5:47 AM Eastern
+    - cron: "47 19 * * *"   # about 2:47 PM Eastern
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scrape.py", "places.py", "employers.csv"]
+permissions:
+  contents: write
+concurrency:
+  group: scrape-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests zipcodes playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python scrape.py
+      - name: Save updated jobs
+        run: |
+          git config user.name "job-board-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Update jobs $(date -u +%F)"
+          git pull --rebase -q || true
+          git push
