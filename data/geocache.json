@@ -2471,6 +2471,48 @@
  ],
  "diemen": [],
  "dig and drain": [],
+ "district living": [
+  {
+   "city": "Hartford",
+   "name": "Institute of Living",
+   "state": "CT"
+  },
+  {
+   "city": "Mobile",
+   "name": "Gordon Oaks Senior Living",
+   "state": "AL"
+  },
+  {
+   "city": "Mobile",
+   "name": "Alabama Living Memorial",
+   "state": "AL"
+  },
+  {
+   "city": "Fremont",
+   "name": "Eaves Apartment Living",
+   "state": "CA"
+  },
+  {
+   "city": "Mobile",
+   "name": "Somerby Senior Living",
+   "state": "AL"
+  },
+  {
+   "city": "Mobile",
+   "name": "Brookside Senior Living Community",
+   "state": "AL"
+  },
+  {
+   "city": "San Francisco",
+   "name": "Living Roof",
+   "state": "CA"
+  },
+  {
+   "city": "Las Vegas",
+   "name": "Harmony Senior Living",
+   "state": "NV"
+  }
+ ],
  "dockside": [
   {
    "city": "Greenville",
@@ -7636,6 +7678,48 @@
  "valdebebas": [],
  "valle la piramide": [],
  "various locations": [],
+ "vienna": [
+  {
+   "city": "Vienna",
+   "name": "Vienna",
+   "state": "VA"
+  },
+  {
+   "city": "Vienna",
+   "name": "Vienna",
+   "state": "GA"
+  },
+  {
+   "city": "Vienna",
+   "name": "Vienna",
+   "state": "IL"
+  },
+  {
+   "city": "Vienna",
+   "name": "Vienna",
+   "state": "WV"
+  },
+  {
+   "city": "Vienna",
+   "name": "Vienna",
+   "state": "MO"
+  },
+  {
+   "city": "Vienna",
+   "name": "Vienna",
+   "state": "ME"
+  },
+  {
+   "city": "Town of Vienna",
+   "name": "Town of Vienna",
+   "state": "NY"
+  },
+  {
+   "city": "Independence Township",
+   "name": "Vienna",
+   "state": "NJ"
+  }
+ ],
  "views at coolray field": [],
  "villages of georgetown": [
   {
