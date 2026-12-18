@@ -3439,6 +3439,13 @@
    "state": "IA"
   }
  ],
+ "gramercy tower": [
+  {
+   "city": "New York",
+   "name": "Coral Tower",
+   "state": "NY"
+  }
+ ],
  "gramercy woods": [
   {
    "city": "Jacksonville",
@@ -3719,6 +3726,18 @@
   {
    "city": "Katy",
    "name": "Houston Swim Club",
+   "state": "TX"
+  }
+ ],
+ "houston tx": [
+  {
+   "city": "Houston",
+   "name": "Houston",
+   "state": "TX"
+  },
+  {
+   "city": "",
+   "name": "Houston County",
    "state": "TX"
   }
  ],
@@ -5190,6 +5209,48 @@
    "city": "City of Niagara Falls",
    "name": "City of Niagara Falls",
    "state": "NY"
+  }
+ ],
+ "nights": [
+  {
+   "city": "Houston",
+   "name": "City Nights Way",
+   "state": "TX"
+  },
+  {
+   "city": "North Las Vegas",
+   "name": "Fuchsia Nights Avenue",
+   "state": "NV"
+  },
+  {
+   "city": "Las Vegas",
+   "name": "Firefly Nights Street",
+   "state": "NV"
+  },
+  {
+   "city": "El Paso",
+   "name": "Arabian Nights Street",
+   "state": "TX"
+  },
+  {
+   "city": "Albuquerque",
+   "name": "Sleepy Nights Road Northwest",
+   "state": "NM"
+  },
+  {
+   "city": "",
+   "name": "Bermuda Nights Street",
+   "state": "NV"
+  },
+  {
+   "city": "Bluffdale",
+   "name": "Royal Nights Way",
+   "state": "UT"
+  },
+  {
+   "city": "North Las Vegas",
+   "name": "Chilly Nights Avenue",
+   "state": "NV"
   }
  ],
  "norcal roseville": [],
