@@ -3072,6 +3072,7 @@
    "state": "TN"
   }
  ],
+ "flexible location": [],
  "floating": [
   {
    "city": "Roxbury Township",
@@ -5266,6 +5267,13 @@
    "city": "North Charleston",
    "name": "North Charleston",
    "state": "SC"
+  }
+ ],
+ "north dakota": [
+  {
+   "city": "",
+   "name": "North Dakota",
+   "state": "ND"
   }
  ],
  "northeast": [
