@@ -5212,6 +5212,48 @@
    "state": "NY"
   }
  ],
+ "night": [
+  {
+   "city": "Philadelphia",
+   "name": "Night",
+   "state": "PA"
+  },
+  {
+   "city": "Saint Louis",
+   "name": "Night",
+   "state": "MO"
+  },
+  {
+   "city": "Owings Mills",
+   "name": "WQLL-AM 1370 Radio Towers (Night)",
+   "state": "MD"
+  },
+  {
+   "city": "",
+   "name": "WVNN-AM 770 (night)",
+   "state": "AL"
+  },
+  {
+   "city": "Portland",
+   "name": "The Quest",
+   "state": "OR"
+  },
+  {
+   "city": "Manchester-by-the-Sea",
+   "name": "Saturday Night Ledge",
+   "state": "MA"
+  },
+  {
+   "city": "Basin",
+   "name": "Saturday Night Hill",
+   "state": "MT"
+  },
+  {
+   "city": "",
+   "name": "Night Fever School Dam",
+   "state": "MT"
+  }
+ ],
  "nights": [
   {
    "city": "Houston",
