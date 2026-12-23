@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:50:20Z",
+ "generated_at": "2026-12-23T20:47:40Z",
  "employers": [
   {
    "employer": "American Landmark",
@@ -11,23 +11,20 @@
    "all_jobs_seen": 19,
    "seconds": 0,
    "sample": [
-    "Community Manager | Dallas, TX",
-    "Maintenance Technician II | Bedford, TX"
+    "Maintenance Supervisor | Dallas, TX",
+    "Community Manager | Dallas, TX"
    ]
   },
   {
    "employer": "AMH",
    "side": "multifamily",
    "system": "workday",
-   "status": "ok",
+   "status": "error: took too long",
    "triangle": 0,
-   "nc": 3,
-   "all_jobs_seen": 4,
-   "seconds": 1,
-   "sample": [
-    "Development Analyst | Charlotte, NC",
-    "District Maintenance Manager | Greensboro, NC"
-   ]
+   "nc": 0,
+   "all_jobs_seen": 0,
+   "seconds": 1500,
+   "sample": []
   },
   {
    "employer": "Ari Apartment Management",
@@ -50,7 +47,7 @@
    "status": "ok",
    "triangle": 2,
    "nc": 2,
-   "all_jobs_seen": 83,
+   "all_jobs_seen": 82,
    "seconds": 11,
    "sample": [
     "COURTESY OFFICER | Raleigh",
@@ -65,7 +62,7 @@
    "triangle": 0,
    "nc": 8,
    "all_jobs_seen": 21,
-   "seconds": 7,
+   "seconds": 8,
    "sample": [
     "Maintenance Technician | Dallas, TX",
     "Service Technician | Everett, MA"
@@ -89,8 +86,8 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 24,
-   "seconds": 0,
+   "all_jobs_seen": 23,
+   "seconds": 1,
    "sample": [
     "Regional Marketing Manager | Boca Raton, FL",
     "Acquisitions Research Associate | Miami, FL"
@@ -103,8 +100,8 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 79,
-   "seconds": 0,
+   "all_jobs_seen": 76,
+   "seconds": 1,
    "sample": [
     "Assistant Community Manager | , CA",
     "Assistant Community Manager | , WA"
@@ -117,8 +114,8 @@
    "status": "ok",
    "triangle": 4,
    "nc": 9,
-   "all_jobs_seen": 284,
-   "seconds": 0,
+   "all_jobs_seen": 282,
+   "seconds": 1,
    "sample": [
     "Floating Property Manager | Raleigh",
     "Maintenance Technician | Raleigh",
@@ -132,8 +129,8 @@
    "status": "ok",
    "triangle": 3,
    "nc": 8,
-   "all_jobs_seen": 89,
-   "seconds": 10,
+   "all_jobs_seen": 86,
+   "seconds": 11,
    "sample": [
     "Maintenance Technician | Raleigh",
     "Assistant General Manager | Raleigh",
@@ -144,11 +141,11 @@
    "employer": "Bell Partners",
    "side": "multifamily",
    "system": "workday",
-   "status": "ok",
+   "status": "error: took too long",
    "triangle": 4,
-   "nc": 9,
-   "all_jobs_seen": 14,
-   "seconds": 814,
+   "nc": 0,
+   "all_jobs_seen": 0,
+   "seconds": 1500,
    "sample": [
     "Leasing Consultant - 119 South | Mebane",
     "Workday HRIS Manager | Raleigh",
@@ -161,7 +158,7 @@
    "system": "greenhouse",
    "status": "ok",
    "triangle": 0,
-   "nc": 3,
+   "nc": 2,
    "all_jobs_seen": 53,
    "seconds": 0,
    "sample": [
@@ -173,11 +170,11 @@
    "employer": "BH Management",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/wday/cxs/pretiumenterpriseservices/livebhcareers/jobs",
+   "status": "error: took too long",
    "triangle": 5,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 60,
+   "seconds": 1500,
    "sample": [
     "Service Technician II | Raleigh",
     "Service Technician III | Cary",
@@ -194,8 +191,8 @@
    "all_jobs_seen": 42,
    "seconds": 1,
    "sample": [
-    "Service Technician II | Bloomington, IN",
-    "Service Technician III | Zionsville, IN"
+    "Operations Manager | Indianapolis, IN",
+    "Service Technician II | Bloomington, IN"
    ]
   },
   {
@@ -206,7 +203,7 @@
    "triangle": 0,
    "nc": 1,
    "all_jobs_seen": 1,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Construction Superintendent | High Point, NC"
    ]
@@ -230,13 +227,12 @@
    "side": "multifamily",
    "system": "greenhouse",
    "status": "ok",
-   "triangle": 3,
-   "nc": 9,
-   "all_jobs_seen": 143,
+   "triangle": 2,
+   "nc": 8,
+   "all_jobs_seen": 135,
    "seconds": 0,
    "sample": [
     "Leasing Consultant | Chapel Hill",
-    "Maintenance Manager | Raleigh",
     "Maintenance Technician | Chapel Hill"
    ]
   },
@@ -247,7 +243,7 @@
    "status": "ok",
    "triangle": 5,
    "nc": 14,
-   "all_jobs_seen": 119,
+   "all_jobs_seen": 118,
    "seconds": 1,
    "sample": [
     "Bilingual Maintenance Technician | Raleigh",
@@ -262,7 +258,7 @@
    "status": "ok",
    "triangle": 1,
    "nc": 1,
-   "all_jobs_seen": 94,
+   "all_jobs_seen": 96,
    "seconds": 10,
    "sample": [
     "Maintenance Supervisor (EPA Cert) - The Chateau Apartments - Carrboro, NC | Carrboro"
@@ -286,8 +282,8 @@
    "status": "ok",
    "triangle": 5,
    "nc": 8,
-   "all_jobs_seen": 60,
-   "seconds": 1,
+   "all_jobs_seen": 59,
+   "seconds": 2,
    "sample": [
     "Make Ready Technician | Morrisville",
     "Leasing Consultant | Raleigh",
@@ -301,7 +297,7 @@
    "status": "ok",
    "triangle": 1,
    "nc": 10,
-   "all_jobs_seen": 269,
+   "all_jobs_seen": 268,
    "seconds": 1,
    "sample": [
     "Leasing Community Intern | Raleigh"
@@ -343,7 +339,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 0,
+   "seconds": 1,
    "sample": []
   },
   {
@@ -434,7 +430,7 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 21,
+   "all_jobs_seen": 20,
    "seconds": 0,
    "sample": [
     "Assistant Property Manager - Inkwell at Baseline ~ Broomfield, CO | Broomfield, CO",
@@ -446,12 +442,13 @@
    "side": "multifamily",
    "system": "ultipro",
    "status": "ok",
-   "triangle": 1,
-   "nc": 2,
+   "triangle": 0,
+   "nc": 1,
    "all_jobs_seen": 166,
    "seconds": 1,
    "sample": [
-    "Community Manager - Magnolia Pointe | Durham"
+    "Maintenance Technician - Castlewood | Davenport, IA",
+    "Leasing Consultant - Wellington Ridge | Covington, GA"
    ]
   },
   {
@@ -459,9 +456,9 @@
    "side": "multifamily",
    "system": "adp",
    "status": "ok",
-   "triangle": 8,
-   "nc": 11,
-   "all_jobs_seen": 20,
+   "triangle": 6,
+   "nc": 10,
+   "all_jobs_seen": 21,
    "seconds": 0,
    "sample": [
     "Property Manager (1668 - Durham, North Carolina) | Durham",
@@ -474,26 +471,28 @@
    "side": "multifamily",
    "system": "ultipro",
    "status": "ok",
-   "triangle": 4,
-   "nc": 9,
-   "all_jobs_seen": 148,
+   "triangle": 5,
+   "nc": 10,
+   "all_jobs_seen": 152,
    "seconds": 1,
    "sample": [
-    "Leasing Specialist | Raleigh",
     "Assistant Community Manager | Durham",
-    "Maintenance Technician | Durham"
+    "Leasing Specialist | Raleigh",
+    "Assistant Community Manager | Durham"
    ]
   },
   {
    "employer": "Fairfield Residential",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 0,
-   "seconds": 1500,
-   "sample": []
+   "all_jobs_seen": 1,
+   "seconds": 151,
+   "sample": [
+    "Maintenance Technician II | Taylors, SC"
+   ]
   },
   {
    "employer": "Fitch Irick",
@@ -501,9 +500,9 @@
    "system": "paycom",
    "status": "ok",
    "triangle": 6,
-   "nc": 26,
-   "all_jobs_seen": 56,
-   "seconds": 8,
+   "nc": 25,
+   "all_jobs_seen": 54,
+   "seconds": 9,
    "sample": [
     "Maintenance Technician | Benson",
     "Maintenance Technician | Angier",
@@ -517,11 +516,11 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 47,
-   "seconds": 2,
+   "all_jobs_seen": 52,
+   "seconds": 3,
    "sample": [
-    "Maintenance Technician | Cordova, TN",
-    "Groundskeeper | Atlanta, GA"
+    "Assistant Property Manager | Melbourne, FL",
+    "Leasing Consultant | Melbourne, FL"
    ]
   },
   {
@@ -531,7 +530,7 @@
    "status": "ok",
    "triangle": 2,
    "nc": 3,
-   "all_jobs_seen": 14,
+   "all_jobs_seen": 15,
    "seconds": 0,
    "sample": [
     "Maintenance Technician | Raleigh",
@@ -556,8 +555,8 @@
    "status": "ok",
    "triangle": 0,
    "nc": 9,
-   "all_jobs_seen": 87,
-   "seconds": 0,
+   "all_jobs_seen": 74,
+   "seconds": 1,
    "sample": [
     "Leasing and Marketing Director - Tributary Rise | Birmingham, AL",
     "Leasing Consultant - Livano Liberty Park | Birmingham, AL"
@@ -598,7 +597,7 @@
    "triangle": 22,
    "nc": 80,
    "all_jobs_seen": 1457,
-   "seconds": 19,
+   "seconds": 24,
    "sample": [
     "Sales Consultant - Overture Centennial | Raleigh",
     "Lead Maintenance Technician - The Signal | Raleigh",
@@ -628,7 +627,7 @@
    "triangle": 3,
    "nc": 4,
    "all_jobs_seen": 109,
-   "seconds": 6,
+   "seconds": 7,
    "sample": [
     "Assistant Property Manager | Raleigh",
     "Maintenance Technician | Raleigh",
@@ -640,9 +639,9 @@
    "side": "multifamily",
    "system": "greenhouse",
    "status": "ok",
-   "triangle": 7,
-   "nc": 35,
-   "all_jobs_seen": 74,
+   "triangle": 6,
+   "nc": 34,
+   "all_jobs_seen": 71,
    "seconds": 0,
    "sample": [
     "Community Manager | Apex",
@@ -657,7 +656,7 @@
    "status": "ok",
    "triangle": 2,
    "nc": 4,
-   "all_jobs_seen": 12,
+   "all_jobs_seen": 13,
    "seconds": 0,
    "sample": [
     "Director of Purchasing and Estimating | Cary",
@@ -693,11 +692,11 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 2,
+   "all_jobs_seen": 3,
    "seconds": 0,
    "sample": [
-    "Assistant Property Manager - Omaha, NE | Omaha, NE",
-    "Multifamily Leasing Specialist - Memphis, TN | Memphis, TN"
+    "Outbound Leasing Specialist - GA and FL Market | None, None",
+    "Assistant Property Manager - Omaha, NE | Omaha, NE"
    ]
   },
   {
@@ -705,14 +704,13 @@
    "side": "multifamily",
    "system": "paycom",
    "status": "ok",
-   "triangle": 3,
-   "nc": 6,
-   "all_jobs_seen": 53,
-   "seconds": 6,
+   "triangle": 2,
+   "nc": 5,
+   "all_jobs_seen": 50,
+   "seconds": 7,
    "sample": [
     "Assistant Renovations Project Manager | Wake Forest",
-    "Leasing Consultant | Raleigh",
-    "Maintenance Technician | Raleigh"
+    "Leasing Consultant | Raleigh"
    ]
   },
   {
@@ -730,11 +728,11 @@
    "employer": "Landmark Properties",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "ok",
    "triangle": 2,
-   "nc": 0,
-   "all_jobs_seen": 0,
-   "seconds": 1500,
+   "nc": 5,
+   "all_jobs_seen": 91,
+   "seconds": 17,
    "sample": [
     "Associate Community Manager - College Inn | Raleigh",
     "Maintenance Technician - College Inn | Raleigh"
@@ -744,11 +742,11 @@
    "employer": "Lifestyle Communities",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://lifestylecommunities.wd1.myworkdayjobs.com/wday/cxs/lifestylecommunities/Lifestyle_Communities_Careers/jobs",
    "triangle": 6,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 1500,
+   "seconds": 271,
    "sample": [
     "Barista & Host | Durham",
     "Bartender | Durham",
@@ -774,11 +772,11 @@
    "employer": "Lyvwell (Brookfield)",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/lyvwellapartments/jobs",
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 1500,
+   "seconds": 91,
    "sample": []
   },
   {
@@ -788,7 +786,7 @@
    "status": "ok",
    "triangle": 8,
    "nc": 13,
-   "all_jobs_seen": 124,
+   "all_jobs_seen": 122,
    "seconds": 2,
    "sample": [
     "Apartment Maintenance Supervisor | MAA Duke Forest | Durham",
@@ -802,9 +800,9 @@
    "system": "ukgready",
    "status": "ok",
    "triangle": 2,
-   "nc": 15,
+   "nc": 14,
    "all_jobs_seen": 50,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Service Technician | Wake Forest",
     "Leasing Consultant | Durham"
@@ -832,7 +830,7 @@
    "triangle": 3,
    "nc": 10,
    "all_jobs_seen": 12,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Apartment Grounds/Punch Technician | Durham",
     "Community Manager | Raleigh",
@@ -845,9 +843,9 @@
    "system": "dayforce",
    "status": "ok",
    "triangle": 2,
-   "nc": 12,
-   "all_jobs_seen": 143,
-   "seconds": 7,
+   "nc": 11,
+   "all_jobs_seen": 142,
+   "seconds": 8,
    "sample": [
     "Service Technician | Garner",
     "Regional Service Manager | Raleigh"
@@ -874,7 +872,7 @@
    "triangle": 8,
    "nc": 36,
    "all_jobs_seen": 53,
-   "seconds": 6,
+   "seconds": 7,
    "sample": [
     "Assistant Community Manager- Palladian Place | Durham",
     "Service Technician - Cosgrove | Chapel Hill",
@@ -885,11 +883,11 @@
    "employer": "NRP Group",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://nrpgroup.wd1.myworkdayjobs.com/wday/cxs/nrpgroup/NRP/jobs",
    "triangle": 6,
-   "nc": 0,
-   "all_jobs_seen": 0,
-   "seconds": 1500,
+   "nc": 1,
+   "all_jobs_seen": 28,
+   "seconds": 262,
    "sample": [
     "Construction Associate - Multifamily | Raleigh",
     "Make Ready Technician | Selma",
@@ -902,12 +900,12 @@
    "system": "workable",
    "status": "ok",
    "triangle": 0,
-   "nc": 0,
-   "all_jobs_seen": 96,
+   "nc": 1,
+   "all_jobs_seen": 97,
    "seconds": 1,
    "sample": [
-    "Maintenance Technician | Houston, TX",
-    "Maintenance Technician | State College, PA"
+    "Maintenance Technician | Wilmington, NC",
+    "Leasing Manager | Reno, NV"
    ]
   },
   {
@@ -932,8 +930,8 @@
    "status": "ok",
    "triangle": 11,
    "nc": 24,
-   "all_jobs_seen": 109,
-   "seconds": 0,
+   "all_jobs_seen": 107,
+   "seconds": 2,
    "sample": [
     "Maintenance Technician - West Village | Durham",
     "Assistant Property Manager - West Village | Durham",
@@ -948,7 +946,7 @@
    "triangle": 4,
    "nc": 5,
    "all_jobs_seen": 57,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Regional Property Manager (NC - Traveling Residential Multi-Family Affordable Housing) | Raleigh",
     "Assistant Community Manager (Affordable Housing) | Raleigh",
@@ -998,11 +996,11 @@
    "employer": "RangeWater Real Estate",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://liverangewater.wd1.myworkdayjobs.com/wday/cxs/liverangewater/RangeWaterRealEstate/jobs",
    "triangle": 8,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 1500,
+   "seconds": 241,
    "sample": [
     "Multi-Site Leasing Consultant - ABODE Reams Point/Alderwood/Arringdon/Stella View | Apex",
     "Maintenance Supervisor - Mebane, NC | Mebane",
@@ -1038,11 +1036,11 @@
    "employer": "S2 Residential",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://s2cp.wd5.myworkdayjobs.com/wday/cxs/s2cp/s2capital/jobs",
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 1500,
+   "seconds": 105,
    "sample": []
   },
   {
@@ -1065,11 +1063,11 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 61,
+   "all_jobs_seen": 62,
    "seconds": 0,
    "sample": [
-    "Apartment Maintenance Technician | Great Falls, MT",
-    "Apartment Maintenance Technician | Bellevue, NE"
+    "Lead Maintenance Technician | Parachute, CO",
+    "Apartment Maintenance Technician | Grand Island, NE"
    ]
   },
   {
@@ -1093,8 +1091,8 @@
    "all_jobs_seen": 19,
    "seconds": 0,
    "sample": [
-    "Maintenance Supervisor | Asheville, NC",
-    "Maintenance Supervisor | Hendersonville, NC"
+    "Maintenance Tech | Greenville, SC",
+    "Maintenance Supervisor | Asheville, NC"
    ]
   },
   {
@@ -1117,7 +1115,7 @@
    "status": "ok",
    "triangle": 3,
    "nc": 3,
-   "all_jobs_seen": 22,
+   "all_jobs_seen": 21,
    "seconds": 0,
    "sample": [
     "Part-Time Leasing Associate | Raleigh",
@@ -1131,12 +1129,12 @@
    "system": "paylocity",
    "status": "ok",
    "triangle": 0,
-   "nc": 1,
-   "all_jobs_seen": 33,
+   "nc": 0,
+   "all_jobs_seen": 32,
    "seconds": 0,
    "sample": [
-    "Leasing Specialist | Sarasota, FL",
-    "Leasing Specialist | Port Saint Lucie, FL"
+    "Leasing Manager | Orlando, FL",
+    "RESIDENT RELATIONS SPECIALIST | Annapolis, MD"
    ]
   },
   {
@@ -1192,11 +1190,11 @@
    "employer": "TRG Management (Related Group)",
    "side": "multifamily",
    "system": "workday",
-   "status": "error: took too long",
+   "status": "ok",
    "triangle": 3,
-   "nc": 0,
-   "all_jobs_seen": 0,
-   "seconds": 1500,
+   "nc": 3,
+   "all_jobs_seen": 3,
+   "seconds": 16,
    "sample": [
     "Housekeeper | Raleigh",
     "Leasing Manager | Raleigh",
@@ -1225,10 +1223,10 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 4,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
-    "Property Manager - ReNew High Ridge | Fitchburg, WI",
-    "Property Manager - ReNew at the Green | Fitchburg, WI"
+    "Part-Time Leasing Consultant - ReNew Friendship Heights | Washington, DC",
+    "Maintenance Technician I - Arrive NoMa | Washington, DC"
    ]
   },
   {
@@ -1252,7 +1250,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 27,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Senior Financial Analyst, Property Finance | None, None",
     "Senior Financial Analyst, Treasury | None, None"
@@ -1304,12 +1302,12 @@
    "status": "ok",
    "triangle": 4,
    "nc": 10,
-   "all_jobs_seen": 34,
+   "all_jobs_seen": 33,
    "seconds": 0,
    "sample": [
     "Groundskeeper | Raleigh",
     "Leasing Consultant | Cary",
-    "Maintenance Technician - EPA Certified | Cary"
+    "Maintenance Technician - EPA Certified | Raleigh"
    ]
   },
   {
@@ -1329,9 +1327,9 @@
    "system": "dayforce",
    "status": "ok",
    "triangle": 1,
-   "nc": 8,
-   "all_jobs_seen": 283,
-   "seconds": 12,
+   "nc": 9,
+   "all_jobs_seen": 280,
+   "seconds": 13,
    "sample": [
     "Property Manager II (Crescent Gardens) | Wilson"
    ]
@@ -1354,8 +1352,8 @@
    "status": "ok",
    "triangle": 2,
    "nc": 3,
-   "all_jobs_seen": 117,
-   "seconds": 1,
+   "all_jobs_seen": 115,
+   "seconds": 2,
    "sample": [
     "Student Ambassador | Raleigh",
     "Leasing Manager | Raleigh"
@@ -1369,7 +1367,7 @@
    "triangle": 1,
    "nc": 2,
    "all_jobs_seen": 8,
-   "seconds": 5,
+   "seconds": 6,
    "sample": [
     "Maintenance Supervisor | Chapel Hill"
    ]
@@ -1392,7 +1390,7 @@
    "status": "ok",
    "triangle": 3,
    "nc": 10,
-   "all_jobs_seen": 43,
+   "all_jobs_seen": 39,
    "seconds": 0,
    "sample": [
     "District Service Manager | Durham",
@@ -1407,8 +1405,8 @@
    "status": "ok",
    "triangle": 2,
    "nc": 2,
-   "all_jobs_seen": 39,
-   "seconds": 6,
+   "all_jobs_seen": 40,
+   "seconds": 7,
    "sample": [
     "Full-Time CDL Class A Driver / Furniture Mover | Durham",
     "Account Executive - Residential | Durham"
@@ -1421,11 +1419,11 @@
    "status": "ok",
    "triangle": 3,
    "nc": 8,
-   "all_jobs_seen": 117,
+   "all_jobs_seen": 115,
    "seconds": 0,
    "sample": [
-    "Events and Ministry Coordinator (Offsite, Part-Time) | Raleigh",
     "Events and Ministry Coordinator (Offsite, Part-Time) | Durham",
+    "Events and Ministry Coordinator (Offsite, Part-Time) | Raleigh",
     "Events and Ministry Coordinator (Onsite) | Durham"
    ]
   },
@@ -1435,8 +1433,8 @@
    "system": "bgsf",
    "status": "ok",
    "triangle": 4,
-   "nc": 11,
-   "all_jobs_seen": 244,
+   "nc": 12,
+   "all_jobs_seen": 249,
    "seconds": 4,
    "sample": [
     "Certified Apartment Maintenance Technician | Raleigh",
@@ -1452,7 +1450,7 @@
    "triangle": 2,
    "nc": 7,
    "all_jobs_seen": 96,
-   "seconds": 11,
+   "seconds": 12,
    "sample": [
     "Restoration Lead Technician | Raleigh",
     "Restoration Technician | Raleigh"
@@ -1466,7 +1464,7 @@
    "triangle": 8,
    "nc": 8,
    "all_jobs_seen": 8,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Assembly Quality Control Associate | Knightdale",
     "Cabinet Assembler | Knightdale",
@@ -1493,12 +1491,12 @@
    "status": "ok",
    "triangle": 5,
    "nc": 7,
-   "all_jobs_seen": 56,
+   "all_jobs_seen": 57,
    "seconds": 0,
    "sample": [
+    "Warehouse Associate (Part Time) | Knightdale",
     "Inventory Control Stocker | Knightdale",
-    "Route Driver (Non CDL) | Knightdale",
-    "Driver Helper | Knightdale"
+    "Warehouse Associate and Driver | Knightdale"
    ]
   },
   {
@@ -1507,8 +1505,8 @@
    "system": "applicantpro",
    "status": "ok",
    "triangle": 0,
-   "nc": 5,
-   "all_jobs_seen": 19,
+   "nc": 4,
+   "all_jobs_seen": 18,
    "seconds": 0,
    "sample": [
     "Call Center Customer Service Representative - On Site | Matthews, NC",
@@ -1586,7 +1584,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 2,
-   "seconds": 5,
+   "seconds": 6,
    "sample": [
     "Claims Coordinator | Mason, OH",
     "Director of Technical Product - Insurance | Mason, OH"
@@ -1657,7 +1655,7 @@
    "triangle": 1,
    "nc": 12,
    "all_jobs_seen": 209,
-   "seconds": 24,
+   "seconds": 25,
    "sample": [
     "Future Glazier/Flat Glass Installer | Raleigh"
    ]
@@ -1670,7 +1668,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 7,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Account Executive | None, None",
     "Account Executive, Enterprise | None, None"
@@ -1697,12 +1695,12 @@
    "status": "ok",
    "triangle": 4,
    "nc": 13,
-   "all_jobs_seen": 447,
-   "seconds": 4,
+   "all_jobs_seen": 437,
+   "seconds": 3,
    "sample": [
     "Field Account Manager, Redi Carpet (Raleigh, NC) | Raleigh",
     "Sales Enablement Specialist, Redi Carpet (Raleigh, NC) | Raleigh",
-    "Delivery Assistant | Morrisville"
+    "Delivery Driver (non CDL) | Morrisville"
    ]
   },
   {
@@ -1807,9 +1805,9 @@
    "system": "phenom",
    "status": "ok",
    "triangle": 29,
-   "nc": 369,
-   "all_jobs_seen": 3719,
-   "seconds": 42,
+   "nc": 375,
+   "all_jobs_seen": 3710,
+   "seconds": 46,
    "sample": [
     "Part Time - Receiver/Stocker - Flexible | Garner",
     "Part Time - Head Cashier - Flexible | Apex",
@@ -1837,7 +1835,7 @@
    "triangle": 19,
    "nc": 19,
    "all_jobs_seen": 23,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Commercial Installer | Raleigh",
     "HVAC Service Technician | Durham",
@@ -1852,7 +1850,7 @@
    "triangle": 21,
    "nc": 40,
    "all_jobs_seen": 147,
-   "seconds": 9,
+   "seconds": 10,
    "sample": [
     "Heavy Equipment Operator | Wendell",
     "2nd shift/PM Mechanic | Sanford",
@@ -1866,7 +1864,7 @@
    "status": "ok",
    "triangle": 2,
    "nc": 32,
-   "all_jobs_seen": 154,
+   "all_jobs_seen": 155,
    "seconds": 1,
    "sample": [
     "Molding Technician II | Sanford",
@@ -1880,11 +1878,11 @@
    "status": "ok",
    "triangle": 0,
    "nc": 41,
-   "all_jobs_seen": 524,
-   "seconds": 61,
+   "all_jobs_seen": 526,
+   "seconds": 64,
    "sample": [
-    "Commercial Service Professional (Handyman / Maintenance) \u2013 Company Van Provided | Manassas, VA",
-    "Residential Service Professional (Handyman) \u2013 Company Van Provided | Manassas, VA"
+    "Dispatcher for Local Home Improvement Company | Granger, IN",
+    "Dispatcher for Local Home Improvement Company | South Bend, IN"
    ]
   },
   {
@@ -1895,7 +1893,7 @@
    "triangle": 3,
    "nc": 3,
    "all_jobs_seen": 3,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Dispatcher/Customer Service Representative | Raleigh",
     "Operations Manager - Skilled Trades | Raleigh",
@@ -1910,7 +1908,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 0,
+   "seconds": 1,
    "sample": []
   },
   {
@@ -1920,7 +1918,7 @@
    "status": "ok",
    "triangle": 0,
    "nc": 0,
-   "all_jobs_seen": 93,
+   "all_jobs_seen": 94,
    "seconds": 0,
    "sample": [
     "Alarm.com Accounting and Finance Talent Network | None, None",
@@ -1934,8 +1932,8 @@
    "status": "ok",
    "triangle": 3,
    "nc": 8,
-   "all_jobs_seen": 330,
-   "seconds": 4,
+   "all_jobs_seen": 325,
+   "seconds": 5,
    "sample": [
     "Fire Sprinkler Inspector | Raleigh",
     "Lead Fire Alarm Technician | Raleigh",
@@ -1964,7 +1962,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 231,
-   "seconds": 26,
+   "seconds": 29,
    "sample": [
     "Repair Project Manager | Ladson, SC",
     "Estimator | Winterset, IA"
@@ -1978,7 +1976,7 @@
    "triangle": 1,
    "nc": 2,
    "all_jobs_seen": 13,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Branch Manager (Multi-Branch) | Morrisville"
    ]
@@ -2031,11 +2029,11 @@
    "status": "ok",
    "triangle": 8,
    "nc": 54,
-   "all_jobs_seen": 1535,
-   "seconds": 17,
+   "all_jobs_seen": 1531,
+   "seconds": 19,
    "sample": [
-    "Driver CDL(B) ASL | Durham",
     "Maintenance Shop Technician B | Durham",
+    "Large Container CDL Driver | Dunn",
     "Roll Off Driver CDL(B) | Durham"
    ]
   },
@@ -2075,7 +2073,7 @@
    "triangle": 5,
    "nc": 8,
    "all_jobs_seen": 210,
-   "seconds": 3,
+   "seconds": 4,
    "sample": [
     "Power Washing Professional / General Labor | Garner",
     "Professional Estimator - DOOR 2 DOOR | Raleigh",
@@ -2101,7 +2099,7 @@
    "triangle": 19,
    "nc": 32,
    "all_jobs_seen": 189,
-   "seconds": 9,
+   "seconds": 11,
    "sample": [
     "Crew Member | Garner",
     "Area Manager | Apex",
@@ -2145,7 +2143,7 @@
    "triangle": 3,
    "nc": 4,
    "all_jobs_seen": 72,
-   "seconds": 7,
+   "seconds": 8,
    "sample": [
     "Waterproofing Field Technician | Apex",
     "Waterproofing Field Service Technician | Apex",
@@ -2159,8 +2157,8 @@
    "status": "ok",
    "triangle": 7,
    "nc": 32,
-   "all_jobs_seen": 508,
-   "seconds": 6,
+   "all_jobs_seen": 502,
+   "seconds": 8,
    "sample": [
     "Project Manager | Raleigh",
     "Sales Representative B2B | Raleigh",
@@ -2173,8 +2171,8 @@
    "system": "oracle",
    "status": "ok",
    "triangle": 29,
-   "nc": 111,
-   "all_jobs_seen": 3010,
+   "nc": 112,
+   "all_jobs_seen": 3008,
    "seconds": 41,
    "sample": [
     "Technical Services Representative | Raleigh",
@@ -2190,7 +2188,7 @@
    "triangle": 2,
    "nc": 5,
    "all_jobs_seen": 5,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Business Development Manager | Raleigh",
     "Community Programs Manager | Raleigh"
@@ -2219,7 +2217,7 @@
    "triangle": 14,
    "nc": 22,
    "all_jobs_seen": 241,
-   "seconds": 3,
+   "seconds": 4,
    "sample": [
     "Business to Business Sales Representative | Durham",
     "Apprentice | Durham",
@@ -2260,7 +2258,7 @@
    "triangle": 7,
    "nc": 9,
    "all_jobs_seen": 9,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Aquatics and Mowing Crew Leader | Raleigh",
     "Facilities and Field Operations Specialist | Raleigh",
@@ -2275,7 +2273,7 @@
    "triangle": 2,
    "nc": 4,
    "all_jobs_seen": 33,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Lawn Maintenance Crew Leader | Raleigh",
     "Lawn Maintenance Crew Member | Raleigh"
@@ -2285,11 +2283,11 @@
    "employer": "Valet Living",
    "side": "vendor",
    "system": "workday",
-   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://valet.wd1.myworkdayjobs.com/wday/cxs/valet/Career_Site/jobs",
+   "status": "error: took too long",
    "triangle": 21,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 240,
+   "seconds": 1500,
    "sample": [
     "Part-time Doorstep Trash Collection Specialist - Night | Spring Lake",
     "Area Leader | Raleigh",
@@ -2303,8 +2301,8 @@
    "status": "ok",
    "triangle": 4,
    "nc": 5,
-   "all_jobs_seen": 81,
-   "seconds": 0,
+   "all_jobs_seen": 82,
+   "seconds": 1,
    "sample": [
     "Commercial Sales Representative | Raleigh",
     "Home Technology Sales Representative | Raleigh",
@@ -2315,11 +2313,11 @@
    "employer": "WASH Multifamily Laundry",
    "side": "vendor",
    "system": "workday",
-   "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://wash.wd5.myworkdayjobs.com/wday/cxs/wash/wash/jobs",
+   "status": "error: took too long",
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 240,
+   "seconds": 1500,
    "sample": []
   },
   {
@@ -2329,7 +2327,7 @@
    "status": "ok",
    "triangle": 5,
    "nc": 9,
-   "all_jobs_seen": 32,
+   "all_jobs_seen": 33,
    "seconds": 6,
    "sample": [
     "Fire Alarm Technician - Raleigh, NC (Sign On Bonus up to $5,000) | Raleigh",
@@ -2357,13 +2355,6 @@
   {
    "employer": "Berkshire Residential Investments",
    "title": "Leasing Consultant",
-   "location": "Berkshire Ballantyne",
-   "placed_in": "Charlotte",
-   "how": "city name inside location"
-  },
-  {
-   "employer": "Berkshire Residential Investments",
-   "title": "Maintenance Technician",
    "location": "Berkshire Ballantyne",
    "placed_in": "Charlotte",
    "how": "city name inside location"
