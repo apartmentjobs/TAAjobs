@@ -1,5 +1,5 @@
 employer,side,system,source_url,enabled,careers_page
-Advenir Azora Living,multifamily,,,no,https://advenirazora.com/careers/
+Advenir Azora Living,multifamily,adp,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b12b2975-df58-462b-9af9-ca402dae9f79&ccId=19000101_000001&lang=en_US,yes,https://advenirazora.com/careers/
 AIR Communities,multifamily,,,no,https://www.aircommunities.com/en/career-home/careers-overview.html
 American Landmark,multifamily,adp,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=40713e50-5803-4ece-9bb8-ad2e87daba21&ccId=19000101_000001&lang=en_US,yes,https://www.alapts.com/careers/
 AMH,multifamily,workday,https://amh.wd12.myworkdayjobs.com/External_Careers,yes,https://www.amh.com/careers
@@ -101,7 +101,7 @@ Parktown Living,multifamily,,,no,https://parktownliving.com/careers/
 PeakMade,multifamily,workable,https://apply.workable.com/peak-made/,yes,https://peakmade.com/careers/
 Pedcor Management Corp.,multifamily,adp,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ca85413-e562-40b1-821a-73ffb404b5b8&ccId=9200143103857_2&lang=en_US,yes,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ca85413-e562-40b1-821a-73ffb404b5b8&ccId=9200143103857_2&lang=en_US
 Pegasus Residential,multifamily,ultipro,https://recruiting.ultipro.com/PEG1001PEGRE/JobBoard/6dfcdea7-dd2c-41bf-b4ff-690fbf06baa4/?q=&o=postedDateDesc&w=&wc=&we=&wpst=,yes,https://recruiting.ultipro.com/PEG1001PEGRE/JobBoard/6dfcdea7-dd2c-41bf-b4ff-690fbf06baa4/?q=&o=postedDateDesc&w=&wc=&we=&wpst=
-Phillips Management Group,multifamily,,,no,https://www.phillipsmanagement.com/jobs
+Phillips Management Group,multifamily,paylocity,https://recruiting.paylocity.com/recruiting/jobs/All/9d9ddf1d-fdb0-41ec-90ae-1cf3a515f224/Phillips-Management,yes,https://recruiting.paylocity.com/recruiting/jobs/All/9d9ddf1d-fdb0-41ec-90ae-1cf3a515f224/Phillips-Management
 Pratum Companies,multifamily,jazzhr,https://pratumco.applytojob.com/apply,yes,https://pratumco.com/careers/
 PRG Real Estate,multifamily,adp,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=441ca0ab-91a8-4ac4-b299-29a4e1e539d4&ccId=19000101_000001&type=MP&lang=en_US&selectedMenuKey=CareerCenter,yes,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=441ca0ab-91a8-4ac4-b299-29a4e1e539d4&ccId=19000101_000001&type=MP&lang=en_US&selectedMenuKey=CareerCenter
 Priderock Capital Management,multifamily,,,no,https://www.priderockcapitalpartnersllc.com/joinourteam
@@ -118,7 +118,7 @@ Simpson Housing,multifamily,icims,https://careers-simpsonhousing.icims.com/jobs/
 Southwood Realty,multifamily,adp,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=652ad7ca-8d94-46f6-bed2-178dcdcd24f4&ccId=2512515314_3326&lang=en_US,yes,https://www.southwoodrealty.com/careers
 StoneCreek Living,multifamily,,,no,https://stonecreekliving.com/career-opportunities/
 STYL Residential,multifamily,paycor,https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d075953d3a0175d33bf6c91443,yes,https://stylresidential.com/careers/
-Summit Management,multifamily,,,no,https://summitmanagementliving.com/careers-smsi/
+Summit Management,multifamily,paylocity,https://recruiting.paylocity.com/recruiting/jobs/All/69c2bcee-abdd-4854-a8f4-0a7ad09c2a06/Summit-Management-Services-Inc,yes,https://summitmanagementliving.com/careers-smsi/
 Taft Management Group,multifamily,,,no,https://www.taftfamilyventures.com/careers
 Thalhimer Multifamily,multifamily,applicantpro,https://thalhimermultifamily.applicantpro.com/jobs/,yes,https://thalhimermultifamily.com/careers/
 The Bainbridge Companies,multifamily,paylocity,https://recruiting.paylocity.com/recruiting/jobs/All/e412467e-857d-4baa-9585-72730835ae4a/The-Bainbridge-Companies,yes,https://recruiting.paylocity.com/recruiting/jobs/All/e412467e-857d-4baa-9585-72730835ae4a/The-Bainbridge-Companies
@@ -143,7 +143,7 @@ Waterton,multifamily,ultipro,https://recruiting2.ultipro.com/WAT1004WALLC/JobBoa
 Weinstein Properties,multifamily,greenhouse,https://job-boards.greenhouse.io/weinsteinproperties,yes,https://job-boards.greenhouse.io/weinsteinproperties
 Wellington Advisors,multifamily,,,no,https://wellingtonadvisors.com/careers/
 Westdale Asset Management,multifamily,,,no,https://www.westdale.com/careers
-Westminster Management,multifamily,,,no,https://wmapts.com/careers/
+Westminster Management,multifamily,dayforce,https://jobs.dayforcehcm.com/en-US/westminster/WESTMINSTER,yes,https://wmapts.com/careers/
 Willow Bridge,multifamily,jibe,https://careers.willowbridgepc.com/,yes,https://careers.willowbridgepc.com/
 WinnResidential,multifamily,dayforce,https://jobs.dayforcehcm.com/en-US/winn/CANDIDATEPORTAL,yes,https://jobs.dayforcehcm.com/en-US/winn/CANDIDATEPORTAL
 WRH Realty,multifamily,icims,https://careers-wrhrealty.icims.com/,yes,https://www.wrhrealty.com/careers
@@ -155,7 +155,7 @@ ACES Cleaning Service,vendor,,,no,https://www.acescleaningservice.com/employment
 Affinity Waste Solutions,vendor,paylocity,https://recruiting.paylocity.com/recruiting/jobs/All/9df2897e-9d6b-4a12-8e09-7e5644523c72/Affinity-Waste-Solutions,yes,https://recruiting.paylocity.com/recruiting/jobs/All/9df2897e-9d6b-4a12-8e09-7e5644523c72/Affinity-Waste-Solutions
 AFR Furniture Rental,vendor,paycom,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=AD3F26B7770994EF1295B93D6B220DD8,yes,https://www.rentfurniture.com/careers
 Airo Mechanical,vendor,,,no,https://www.airomechanical.com/careers/
-All Weather Contractors,vendor,,,no,https://allweathercontractors.com/careers/
+All Weather Contractors,vendor,paycom,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=1FB4BAF928EDAC0F950F8EAC21BCDF99,yes,https://allweathercontractors.com/careers/
 Apartment Life,vendor,greenhouse,https://job-boards.greenhouse.io/apartmentlife,yes,https://job-boards.greenhouse.io/apartmentlife
 Apartments.com (CoStar),vendor,,,no,https://www.costargroup.com/careers
 AppFolio,vendor,,,no,https://www.appfolio.com/company/careers
@@ -187,7 +187,7 @@ Davey Tree,vendor,,https://jobs.davey.com/,no,https://jobs.davey.com/
 Diamond Landscape Services,vendor,,,no,https://diamondnc.com/Employment-application.pdf
 Doin' Work NC,vendor,,,no,https://doinworknc.com/employment
 Domuso,vendor,,,no,https://www.domuso.com/careers
-Dragonfly Pond Works,vendor,,,no,https://www.dragonflypondworks.com/careers
+Dragonfly Pond Works,vendor,applicantpro,https://dragonflypondworks.applicantpro.com/jobs/,yes,https://www.dragonflypondworks.com/careers
 Duke Energy,vendor,workday,https://dukeenergy.wd1.myworkdayjobs.com/search,yes,https://www.duke-energy.com/our-company/careers
 Economy Exterminators,vendor,paylocity,https://recruiting.paylocity.com/recruiting/jobs/All/0027d8f9-025e-4ed5-9c93-28e7e74478ae/Economy-Exterminators,yes,https://www.economyexterminators.com/employment/
 Element Service Group,vendor,,,no,https://callelement.com/careers
@@ -243,7 +243,7 @@ Odyssey Mechanical,vendor,,,no,https://odysseymechanical.com/careers/
 Paul Davis Restoration,vendor,careerplug,https://paul-davis-restoration-of-the-south-region.careerplug.com/jobs,yes,https://paul-davis-restoration-of-the-south-region.careerplug.com/jobs
 Paved Assets,vendor,,,no,https://pavedassets.com/careers/
 Pine Valley Construction Co.,vendor,,,no,https://pinevalleyconstruction.com/join-our-team/
-Pitt Electric ORI,vendor,,,no,https://pittelectric.com/careers/
+Pitt Electric ORI,vendor,paylocity,https://recruiting.paylocity.com/recruiting/jobs/All/cfa5db82-8c4c-4547-8bda-e1d0492131ae/Pitt-Electric-ORI-LLC,yes,https://pittelectric.com/careers/
 PointCentral (Alarm.com),vendor,greenhouse,https://boards.greenhouse.io/alarmcom,yes,https://alarm.com/careers/
 Professional Restoration Services,vendor,,,no,https://prshelp.com/opportunities/
 Prosource Fitness Equipment,vendor,,,no,https://www.prosourcefitness.com/careers/
@@ -286,7 +286,7 @@ Team Pest USA,vendor,applicantpro,https://pestusa.applicantpro.com/jobs/,yes,htt
 The Hiller Companies,vendor,,,no,https://hillerfire.com/careers/
 The Liberty Group,vendor,,,no,https://thelibertygroup.com/submit-your-resume/
 TheGuarantors,vendor,rippling,https://ats.rippling.com/theguarantors-open-positions/jobs,yes,https://www.theguarantors.com:443/careers
-THS National,vendor,,,no,https://thsnational.com/careers/
+THS National,vendor,paycom,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=805264DED2A4DCEBAF1B0580744D8531,yes,https://thsnational.com/careers/
 Tidal Electrical Services,vendor,,,no,https://tidalelectricalservices.com/careers
 Trash Fairies,vendor,,,no,https://www.trashfairies.com/courier-routes
 TRG Heating and Cooling,vendor,,,no,https://www.trianglerepairgroupnc.com/careers
@@ -300,7 +300,7 @@ USA MDU Solutions,vendor,,,no,https://usa-groups.com/careers/
 Valet Living,vendor,workday,https://valet.wd1.myworkdayjobs.com/Career_Site,yes,https://careers.valetliving.com/
 Vector Security,vendor,ultipro,https://recruiting.ultipro.com/VEC1000/JobBoard/efa47289-614a-853c-0fbf-b23f53b84946/,yes,https://www.vectorsecurity.com/our-company/careers/
 WASH Multifamily Laundry,vendor,workday,https://wash.wd5.myworkdayjobs.com/wash,yes,https://wash.wd5.myworkdayjobs.com/wash
-Watchtower Security,vendor,,,no,https://watchtower-security.com/careers/
+Watchtower Security,vendor,rippling,https://ats.rippling.com/watchtower-security/jobs,yes,https://watchtower-security.com/careers/
 Wayne Automatic Fire Sprinklers,vendor,paycom,https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=2F554E62B4F7831AE68D7765FB6DE314,yes,https://www.waynefire.com/career-opportunities/
 William Parrish Plumbing,vendor,,,no,https://www.williamparrishplumbing.com/about-us/careers/
 Window Hero,vendor,careerplug,https://window-hero-careers.careerplug.com/jobs,yes,https://window-hero-careers.careerplug.com/jobs
