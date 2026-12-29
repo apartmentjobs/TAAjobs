@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:35:39Z",
+ "generated_at": "2026-12-29T03:03:15Z",
  "employers": [
   {
    "employer": "Advenir Azora Living",
@@ -23,7 +23,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 19,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Community Manager | San Antonio, TX",
     "Regional Property Manager | Dallas, TX"
@@ -62,7 +62,7 @@
    "triangle": 2,
    "nc": 2,
    "all_jobs_seen": 80,
-   "seconds": 13,
+   "seconds": 10,
    "sample": [
     "COURTESY OFFICER | Raleigh",
     "MAINTENANCE SERVICE TECHNICIAN | Cary"
@@ -76,7 +76,7 @@
    "triangle": 0,
    "nc": 7,
    "all_jobs_seen": 22,
-   "seconds": 9,
+   "seconds": 7,
    "sample": [
     "Maintenance Technician | Conyers, GA",
     "Maintenance Technician | Dallas, TX"
@@ -101,7 +101,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 24,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Regional Marketing Manager | Boca Raton, FL",
     "Acquisitions Research Associate | Miami, FL"
@@ -115,7 +115,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 73,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Assistant Community Manager | , CA",
     "Assistant Community Manager | , WA"
@@ -144,7 +144,7 @@
    "triangle": 3,
    "nc": 8,
    "all_jobs_seen": 82,
-   "seconds": 13,
+   "seconds": 10,
    "sample": [
     "Maintenance Technician | Raleigh",
     "Assistant General Manager | Raleigh",
@@ -188,7 +188,7 @@
    "triangle": 5,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 241,
+   "seconds": 136,
    "sample": [
     "Service Technician II | Raleigh",
     "Service Technician III | Cary",
@@ -243,8 +243,8 @@
    "status": "ok",
    "triangle": 2,
    "nc": 7,
-   "all_jobs_seen": 142,
-   "seconds": 0,
+   "all_jobs_seen": 141,
+   "seconds": 1,
    "sample": [
     "Leasing Consultant | Chapel Hill",
     "Maintenance Technician | Chapel Hill"
@@ -273,7 +273,7 @@
    "triangle": 1,
    "nc": 1,
    "all_jobs_seen": 97,
-   "seconds": 13,
+   "seconds": 10,
    "sample": [
     "Maintenance Supervisor (EPA Cert) - The Chateau Apartments - Carrboro, NC | Carrboro"
    ]
@@ -297,7 +297,7 @@
    "triangle": 5,
    "nc": 8,
    "all_jobs_seen": 53,
-   "seconds": 2,
+   "seconds": 1,
    "sample": [
     "Make Ready Technician | Morrisville",
     "Maintenance Technician | Raleigh",
@@ -312,7 +312,7 @@
    "triangle": 1,
    "nc": 9,
    "all_jobs_seen": 265,
-   "seconds": 1,
+   "seconds": 2,
    "sample": [
     "Leasing Community Intern | Raleigh"
    ]
@@ -415,9 +415,9 @@
    "system": "workday",
    "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/External/jobs",
    "triangle": 19,
-   "nc": 14,
-   "all_jobs_seen": 116,
-   "seconds": 158,
+   "nc": 0,
+   "all_jobs_seen": 0,
+   "seconds": 241,
    "sample": [
     "Sr. Assistant Project Manager - Ops | Raleigh",
     "Mobile Maintenance Technician | Raleigh",
@@ -432,7 +432,7 @@
    "triangle": 0,
    "nc": 2,
    "all_jobs_seen": 2,
-   "seconds": 91,
+   "seconds": 226,
    "sample": [
     "Assistant Community Director - The Preserve at Ballantyne Commons | Charlotte, NC",
     "Maintenance Technician - The Preserve at Ballantyne Commons | Charlotte, NC"
@@ -515,7 +515,7 @@
    "triangle": 5,
    "nc": 22,
    "all_jobs_seen": 50,
-   "seconds": 10,
+   "seconds": 7,
    "sample": [
     "Maintenance Technician | Angier",
     "Maintenance Technician | Rolesville",
@@ -609,8 +609,8 @@
    "status": "ok",
    "triangle": 23,
    "nc": 78,
-   "all_jobs_seen": 1417,
-   "seconds": 20,
+   "all_jobs_seen": 1428,
+   "seconds": 16,
    "sample": [
     "Maintenance Technician - Atlantic Springs | Raleigh",
     "Leasing Consultant - Overture Centennial 55+ | Raleigh",
@@ -755,9 +755,9 @@
    "system": "workday",
    "status": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://lifestylecommunities.wd1.myworkdayjobs.com/wday/cxs/lifestylecommunities/Lifestyle_Communities_Careers/jobs",
    "triangle": 6,
-   "nc": 4,
-   "all_jobs_seen": 20,
-   "seconds": 259,
+   "nc": 0,
+   "all_jobs_seen": 0,
+   "seconds": 91,
    "sample": [
     "Barista & Host | Durham",
     "Bartender | Durham",
@@ -798,7 +798,7 @@
    "triangle": 8,
    "nc": 13,
    "all_jobs_seen": 123,
-   "seconds": 3,
+   "seconds": 2,
    "sample": [
     "Apartment Maintenance Supervisor | MAA Arringdon | Morrisville",
     "Service Technician | MAA Nixie | Durham",
@@ -841,7 +841,7 @@
    "triangle": 3,
    "nc": 10,
    "all_jobs_seen": 12,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Apartment Grounds/Punch Technician | Durham",
     "Community Manager | Raleigh",
@@ -900,7 +900,7 @@
    "triangle": 4,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 240,
+   "seconds": 241,
    "sample": [
     "Make Ready Technician | Selma",
     "Project Superintendent - Construction (Multifamily) Cary, NC | Raleigh",
@@ -1088,7 +1088,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 63,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Assistant Property Manager | Rio Rancho, NM",
     "Lead Maintenance Technician | Parachute, CO"
@@ -1355,7 +1355,7 @@
    "triangle": 0,
    "nc": 1,
    "all_jobs_seen": 48,
-   "seconds": 2,
+   "seconds": 3,
    "sample": [
     "Service Technician II | Mansfield, TX",
     "Service Technician II | Montgomery, AL"
@@ -1380,7 +1380,7 @@
    "triangle": 1,
    "nc": 10,
    "all_jobs_seen": 281,
-   "seconds": 12,
+   "seconds": 13,
    "sample": [
     "Property Manager II (Crescent Gardens) | Wilson"
    ]
@@ -1404,7 +1404,7 @@
    "triangle": 3,
    "nc": 4,
    "all_jobs_seen": 118,
-   "seconds": 1,
+   "seconds": 2,
    "sample": [
     "Maintenance Technician | Raleigh",
     "Student Ambassador | Raleigh",
@@ -1458,7 +1458,7 @@
    "triangle": 2,
    "nc": 2,
    "all_jobs_seen": 39,
-   "seconds": 6,
+   "seconds": 4,
    "sample": [
     "Full-Time CDL Class A Driver / Furniture Mover | Durham",
     "Account Executive - Residential | Durham"
@@ -1570,7 +1570,7 @@
    "triangle": 0,
    "nc": 4,
    "all_jobs_seen": 18,
-   "seconds": 0,
+   "seconds": 2,
    "sample": [
     "Call Center Customer Service Representative - On Site | Matthews, NC",
     "Call Center Customer Service Representative - On Site | Monroe, NC"
@@ -1664,7 +1664,7 @@
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 2,
-   "seconds": 5,
+   "seconds": 4,
    "sample": [
     "Claims Coordinator | Mason, OH",
     "Director of Technical Product - Insurance | Mason, OH"
@@ -1836,11 +1836,11 @@
    "employer": "Iron Fish Construction",
    "side": "vendor",
    "system": "paycor",
-   "status": "ok",
+   "status": "error: ReadTimeout: HTTPSConnectionPool(host='recruitingbypaycor.com', port=443): Read timed out. (read timeout=30)",
    "triangle": 0,
    "nc": 0,
    "all_jobs_seen": 0,
-   "seconds": 0,
+   "seconds": 30,
    "sample": []
   },
   {
@@ -1885,9 +1885,9 @@
    "system": "phenom",
    "status": "ok",
    "triangle": 19,
-   "nc": 385,
-   "all_jobs_seen": 3588,
-   "seconds": 40,
+   "nc": 384,
+   "all_jobs_seen": 3578,
+   "seconds": 42,
    "sample": [
     "Part Time - Head Cashier - Flexible | Apex",
     "Retail Sales \u2013 Part Time | Wilson",
@@ -1931,7 +1931,7 @@
    "triangle": 21,
    "nc": 40,
    "all_jobs_seen": 147,
-   "seconds": 9,
+   "seconds": 8,
    "sample": [
     "Heavy Equipment Operator | Wendell",
     "2nd shift/PM Mechanic | Sanford",
@@ -1961,7 +1961,7 @@
    "triangle": 0,
    "nc": 40,
    "all_jobs_seen": 529,
-   "seconds": 61,
+   "seconds": 62,
    "sample": [
     "Operations Manager | Charlotte, NC",
     "Home Improvement Professional | Deltona, FL"
@@ -2100,7 +2100,7 @@
    "triangle": 0,
    "nc": 4,
    "all_jobs_seen": 11,
-   "seconds": 6,
+   "seconds": 5,
    "sample": [
     "PROJECT COORDINATOR | Charlotte, NC",
     "KEY BUSINESS MANAGER | Chantilly, VA"
@@ -2126,12 +2126,12 @@
    "status": "ok",
    "triangle": 8,
    "nc": 57,
-   "all_jobs_seen": 1527,
+   "all_jobs_seen": 1528,
    "seconds": 17,
    "sample": [
+    "Roll Off Driver CDL(B) | Durham",
     "Driver CDL(B) ASL | Durham",
-    "Maintenance Shop Technician B | Durham",
-    "Fleet Maintenance Supervisor - $5,000 Bonus (2nd Shift) | Durham"
+    "Maintenance Shop Technician B | Durham"
    ]
   },
   {
@@ -2239,7 +2239,7 @@
    "triangle": 3,
    "nc": 4,
    "all_jobs_seen": 71,
-   "seconds": 7,
+   "seconds": 6,
    "sample": [
     "Waterproofing Field Technician | Apex",
     "Waterproofing Field Service Technician | Apex",
@@ -2268,8 +2268,8 @@
    "status": "ok",
    "triangle": 26,
    "nc": 95,
-   "all_jobs_seen": 2865,
-   "seconds": 38,
+   "all_jobs_seen": 2863,
+   "seconds": 39,
    "sample": [
     "Bilingual Multi-Location Customer Service Specialist (Spanish) | Raleigh",
     "Bilingual Customer Service Specialist (Spanish) | Durham",
@@ -2383,7 +2383,7 @@
    "triangle": 2,
    "nc": 4,
    "all_jobs_seen": 34,
-   "seconds": 1,
+   "seconds": 0,
    "sample": [
     "Lawn Maintenance Crew Leader | Raleigh",
     "Lawn Maintenance Crew Member | Raleigh"
@@ -2412,7 +2412,7 @@
    "triangle": 4,
    "nc": 5,
    "all_jobs_seen": 79,
-   "seconds": 0,
+   "seconds": 1,
    "sample": [
     "Commercial Sales Representative | Raleigh",
     "Home Technology Sales Representative | Raleigh",
@@ -2449,7 +2449,7 @@
    "triangle": 5,
    "nc": 9,
    "all_jobs_seen": 33,
-   "seconds": 6,
+   "seconds": 5,
    "sample": [
     "Fire Alarm Technician - Raleigh, NC (Sign On Bonus up to $5,000) | Raleigh",
     "Fire Alarm Fitters and Apprentices - Raleigh, NC | Raleigh",
