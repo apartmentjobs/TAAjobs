@@ -2379,6 +2379,13 @@
   }
  ],
  "coppermaker square": [],
+ "coral springs": [
+  {
+   "city": "",
+   "name": "Coral Springs",
+   "state": "FL"
+  }
+ ],
  "cork": [
   {
    "city": "Cork",
@@ -2780,6 +2787,13 @@
    "city": "",
    "name": "Doral",
    "state": "FL"
+  }
+ ],
+ "dt dallas tx": [
+  {
+   "city": "Dallas",
+   "name": "Dallas",
+   "state": "TX"
   }
  ],
  "dt los angeles ca": [
