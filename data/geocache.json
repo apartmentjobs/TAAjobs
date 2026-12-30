@@ -13,6 +13,7 @@
    "state": "OR"
   }
  ],
+ "300 500 units littleton co": [],
  "300 500 units magnolia tx": [],
  "300 riverside": [
   {
@@ -1077,6 +1078,13 @@
   }
  ],
  "berkshire 15 central place": [],
+ "berkshire aspen grove": [
+  {
+   "city": "Littleton",
+   "name": "Berkshire Aspen Grove",
+   "state": "CO"
+  }
+ ],
  "berkshire auburn": [
   {
    "city": "Dallas",
@@ -4204,6 +4212,23 @@
  "job locations us md": [],
  "job locations us new york": [],
  "job locations us nm": [],
+ "john island": [
+  {
+   "city": "",
+   "name": "John Island",
+   "state": "AK"
+  },
+  {
+   "city": "Stonington",
+   "name": "John Island",
+   "state": "ME"
+  },
+  {
+   "city": "",
+   "name": "John Island",
+   "state": "AK"
+  }
+ ],
  "johns island": [
   {
    "city": "Johns Island",
@@ -7886,6 +7911,18 @@
    "state": "TX"
   }
  ],
+ "the sanderling": [
+  {
+   "city": "Chesapeake",
+   "name": "The Sanderling",
+   "state": "VA"
+  },
+  {
+   "city": "State College",
+   "name": "The Sanderling",
+   "state": "PA"
+  }
+ ],
  "the scottie": [
   {
    "city": "Memphis",
@@ -8148,6 +8185,7 @@
  "unique fort myers": [],
  "unique services naples": [],
  "unique services parrish": [],
+ "up to 299 units littleton co": [],
  "up to 299 units river oaks houston tx": [],
  "utah": [
   {
@@ -8414,6 +8452,13 @@
    "city": "Baton Rouge",
    "name": "Coastal Restoration and Protection Authority",
    "state": "LA"
+  }
+ ],
+ "waterford creek": [
+  {
+   "city": "Charlotte",
+   "name": "Waterford Creek",
+   "state": "NC"
   }
  ],
  "watford": [
