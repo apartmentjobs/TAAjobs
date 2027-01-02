@@ -8667,6 +8667,28 @@
    "state": "TN"
   }
  ],
+ "west region": [
+  {
+   "city": "",
+   "name": "Aleutians West Census Area",
+   "state": ""
+  },
+  {
+   "city": "Camarillo",
+   "name": "Caltrans Camarillo and West Region Maintenance Station",
+   "state": "CA"
+  },
+  {
+   "city": "Foster City",
+   "name": "Caltrans West Bay Region Maintenance Station",
+   "state": "CA"
+  },
+  {
+   "city": "Lubbock",
+   "name": "West Texas Region Disposal Facility",
+   "state": "TX"
+  }
+ ],
  "white river junction": [
   {
    "city": "Hartford",
